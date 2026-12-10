@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#102f2a">
+  <title>Ottawa Vote Explorer</title>
+  <link rel="stylesheet" href="styles.css?v=arcgis-layout-1">
+</head>
+<body>
+  <header class="hero">
+    <div class="hero-inner">
+      <p class="eyebrow"><span class="eyebrow-mark"></span> Ottawa · Sutcliffe vote archive through 2026-11-25</p>
+      <h1>Sutcliffe on<br><span>the environment.</span></h1>
+      <p class="hero-copy">Campaign claims, independent tracker checks, and his council votes—side by side.</p>
+
+      <div class="promise-preview" aria-label="Campaign promise highlights">
+        <p><span>2022</span> One million trees · electric or hybrid city fleet by 2030</p>
+        <p><span>2026</span> $500M for climate-resilient infrastructure · faster fleet transition</p>
+      </div>
+
+      <div class="scorecard" aria-label="Vote totals">
+        <div class="score-main">
+          <span class="score-number" id="voteTotal">—</span>
+          <span class="score-caption">screened environmental votes</span>
+        </div>
+        <div class="score-breakdown">
+          <div class="score-label"><span>For the motion</span><strong id="forCount">—</strong></div>
+          <div class="bar-track" aria-hidden="true"><span id="forBar" class="bar-for"></span></div>
+          <div class="score-label"><span>Against the motion</span><strong id="againstCount">—</strong></div>
+          <div class="bar-track" aria-hidden="true"><span id="againstBar" class="bar-against"></span></div>
+        </div>
+        <p class="score-footnote">For / against describes the motion—not whether it was good or bad for the environment.</p>
+      </div>
+      <a class="jump-link" href="#campaign-check">Compare the evidence <span aria-hidden="true">↓</span></a>
+    </div>
+    <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+    <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section id="campaign-check" class="campaign-section">
+      <div class="record-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">Campaign → council record</p>
+          <h2>Claims. Tracker checks. Votes.</h2>
+        </div>
+        <p class="coverage-range">2022–2026 · 6 issue areas</p>
+      </div>
+      <p class="tracker-status"><strong>Survey check (reviewed 2026-12-09):</strong> no Sutcliffe answer appears in Ecology Ottawa's published 2022 or 2026 mayoral responses; non-response is not a policy position. Its separate 2026 volunteer scan covers published material through 2026-10-20 and is not an endorsement or survey score. <a href="https://www.ecologyottawa.ca/mayor" target="_blank" rel="noopener">2022 responses</a> · <a href="https://www.ecologyottawa.ca/mayoral_candidates" target="_blank" rel="noopener">2026 responses</a></p>
+      <aside class="arcgis-download-card" aria-labelledby="arcgisDownloadTitle">
+        <div class="arcgis-download-copy">
+          <p class="eyebrow dark-eyebrow">ArcGIS StoryMaps</p>
+          <h3 id="arcgisDownloadTitle">Download the map and vote records</h3>
+          <p>Use the annual Ottawa boundary layer for the map and the 127-row CSV as a searchable vote table. These are citywide records, not 127 vote locations or photos.</p>
+        </div>
+        <div class="arcgis-download-actions">
+          <a class="arcgis-download-primary" href="data/ottawa_sutcliffe_arcgis_storymap.zip" download>Download ArcGIS upload kit <span>↓</span></a>
+          <a href="data/ottawa_sutcliffe_environmental_votes.geojson" download>Annual map layer · GeoJSON <span>↓</span></a>
+          <a href="data/ottawa_sutcliffe_environmental_votes.csv" download>127 vote records · CSV <span>↓</span></a>
+        </div>
+        <p class="arcgis-download-note"><strong>Important:</strong> 127 is the number of unreviewed environmental-keyword candidates in this saved archive—not all of Sutcliffe’s votes and not a verified list of every environmental vote. The map layer has one overlapping city boundary per year; it contains no ward or individual vote locations. Upload the GeoJSON as a hosted feature layer and the CSV as a hosted table.</p>
+        <details class="arcgis-code-note">
+          <summary>Which code belongs in ArcGIS?</summary>
+          <p>This explorer is HTML, CSS, and JavaScript; its offline data builder is Python. No code is needed to upload the files. Use Arcade for Map Viewer pop-up or label expressions, Python for ArcGIS Pro geoprocessing, and JavaScript for a custom web app. A StoryMaps Embed block is for web content, not for running pasted Python or Arcade.</p>
+          <a href="https://doc.arcgis.com/en/arcgis-online/create-maps/add-layers-from-file.htm" target="_blank" rel="noopener">ArcGIS Online: add layers from files ↗</a>
+        </details>
+      </aside>
+      <details class="evidence-sources tracker-method">
+        <summary>Which trackers—and how current?</summary>
+        <ul>
+          <li><strong>Ecology Ottawa:</strong> its surveys publish candidate responses, while its separate volunteer scan reviews four leading mayoral platforms and debate material through 2026-10-20. The organization says it does not endorse candidates.</li>
+          <li><strong>Ottawa Accountability:</strong> its mayor page tracks selected 2022 promises. The issue cards show last-updated dates from 2024-11-20 to 2025-01-16, so they are not a final 2026 term audit.</li>
+          <li><strong>CBC:</strong> its 2026 review independently checked selected 2022 promises and reports newer progress on chargers, trees, fleet timing, retrofits, road salt, waste, and other files. Its selected review is not a full audit of every promise.</li>
+          <li><strong>CAFES / Environmental Defence:</strong> the Renewables-Ready list measures signatures on one pledge, not a candidate's full energy record. Ecology Ottawa reported Sutcliffe had not signed by 2026-10-20.</li>
+          <li><strong>After the 2026 election:</strong> CAFES reviewed the new platform and said it would track delivery. Those 2026-2030 commitments are forward-looking; this page does not claim they have been delivered.</li>
+        </ul>
+      </details>
+      <details class="evidence-sources methodology">
+        <summary>How progress, policy timing, and priority are assessed</summary>
+        <div class="methodology-copy">
+          <p><strong>Policy stages:</strong> agenda-setting → formulation (staff options, evidence, and consultation) → decision (committee/Council approval) → implementation (funding, procurement, delivery) → evaluation (measured results). Reaching a later stage is not proof that the promised outcome was achieved.</p>
+          <p><strong>Status labels:</strong> “Reported complete” attributes completion to the named source; “partial” means an action began but results are not established; “changed” records a revised target; “disputed” means sources use different accounting or scopes; “unknown” means this review found no current status, not that no work occurred; and “not assessed” marks a new 2026-2030 promise.</p>
+          <p><strong>Priority is a hypothesis, not a verdict:</strong> compare files at similar stages and account for cost, staff capacity, legal/regulatory steps, deadlines, external funding, reversibility, and community input. One file advancing first does not prove motive or that another was deliberately deprioritized. A dinner, donor, or shared event is not evidence of influence without a dated, file-specific record.</p>
+          <p><strong>Network evidence:</strong> use public lobbyist filings, official meeting records, campaign-finance filings, and reliably documented public roles. This review has not verified a specific business-dinner attendance list or used private whereabouts to infer an “inner circle.”</p>
+          <p><strong>Vote-audit snapshot:</strong> the saved comparison was completed 2026-12-09 and checked 150 meeting pages in the archive through 2026-11-25. It reported 310 matched motions, 4 mismatches, 10 ambiguous alignments, and 33 motions without comparable member-level vote rows. These results are a dated snapshot embedded in this page; normal app startup does not refresh the City pages or rerun the audit.</p>
+          <p><strong>Separate rubrics:</strong> <a href="https://www.ottawavotes.info/#sources" target="_blank" rel="noopener">OttawaVotes.info</a> describes its own affordability scoring and says its roll calls come from City eScribe and its promise tracking from Ottawa Accountability. Those affordability judgments are not official vote labels and are not imported as environmental scores here.</p>
+        </div>
+      </details>
+      <div id="campaignList" class="campaign-grid" aria-live="polite"></div>
+      <p class="campaign-method">Vote direction describes the exact motion, not its environmental effect or Sutcliffe’s personal reasoning. A short tracker description is not the formal motion title; each vote card shows the City agenda item and links to the official minutes. “No member-level roll call” means the City minutes could not independently confirm that tracker entry. Related votes are not proof a campaign promise was fulfilled. Tewin debate coverage describes a Council action; the saved archive does not establish a personal Sutcliffe vote on it.</p>
+    </section>
+
+    <section id="vote-record" class="record">
+      <div class="record-heading">
+        <div>
+          <p class="eyebrow dark-eyebrow">The record</p>
+          <h2>Screened votes. In order.</h2>
+        </div>
+        <p id="coverageRange" class="coverage-range"></p>
+      </div>
+
+      <div class="filters" aria-label="Filter Sutcliffe's recorded votes">
+        <div id="categoryFilters" class="category-filters" aria-label="Environmental topic">
+          <button type="button" class="filter-chip is-active" data-category="all" aria-pressed="true">All topics</button>
+          <button type="button" class="filter-chip" data-category="climate_energy" aria-pressed="false">Climate &amp; energy</button>
+          <button type="button" class="filter-chip" data-category="land_use_green_infrastructure" aria-pressed="false">Land &amp; nature</button>
+          <button type="button" class="filter-chip" data-category="transport_mobility" aria-pressed="false">Transport</button>
+          <button type="button" class="filter-chip" data-category="conservation_waste" aria-pressed="false">Waste &amp; waterways</button>
+        </div>
+        <label class="sr-only" for="yearSelect">Filter by year</label>
+        <select id="yearSelect" aria-label="Filter by year">
+          <option value="all">All years</option>
+        </select>
+        <label class="search-box">
+          <span class="sr-only">Search votes</span>
+          <span aria-hidden="true">⌕</span>
+          <input id="searchInput" type="search" placeholder="Search a topic or motion">
+        </label>
+      </div>
+
+      <div class="list-summary">
+        <p id="resultCount" aria-live="polite"></p>
+        <span>Oldest first</span>
+      </div>
+      <div id="motionList" class="motion-list" aria-live="polite"></div>
+      <button id="showMore" class="show-more" type="button" hidden>Show more votes</button>
+    </section>
+
+    <section class="record-notes">
+      <details class="note-panel">
+        <summary>What this record can—and can’t—tell you</summary>
+        <div class="note-content">
+          <p>These are keyword-screened motions with a recorded mayoral vote. The list is a research index, not a fully reviewed environmental scorecard. A vote shows a choice on a motion; it does not establish his personal reasoning or the motion’s environmental impact.</p>
+          <p>Campaign answers, meeting remarks, lobbying records, and media reports are separate evidence. They should be linked to a specific date and issue before drawing comparisons. The saved vote archive ends <strong>November 25, 2026</strong>; it does not establish when Sutcliffe first held office.</p>
+        </div>
+      </details>
+
+      <details class="note-panel">
+        <summary>Campaign, meeting &amp; lobbying sources</summary>
+        <div class="source-links">
+          <a href="https://app06.ottawa.ca/election/2022_en.html" target="_blank" rel="noopener">Official 2022 election results <span>↗</span></a>
+          <a href="https://www.ecologyottawa.ca/mayor" target="_blank" rel="noopener">Ecology Ottawa · 2022 mayoral survey results <span>↗</span></a>
+          <a href="https://www.ecologyottawa.ca/mayoral_candidates" target="_blank" rel="noopener">Ecology Ottawa · 2026 mayoral survey results <span>↗</span></a>
+          <a href="https://www.ecologyottawa.ca/2026_mayoral_race_environmental_platform_scan" target="_blank" rel="noopener">Ecology Ottawa · 2026 mayoral platform scan <span>↗</span></a>
+          <a href="https://www.ottawaaccountability.ca/officials/mayor-ottawa" target="_blank" rel="noopener">Ottawa Accountability · 2022 mayoral promise tracker <span>↗</span></a>
+          <a href="https://www.ottawavotes.info/#sources" target="_blank" rel="noopener">OttawaVotes.info · separate affordability rubric and source methodology <span>↗</span></a>
+          <a href="https://cafesottawa.ca/candidates-renewables-ready-pledge/" target="_blank" rel="noopener">CAFES / Environmental Defence · Renewables-Ready pledge tracker <span>↗</span></a>
+          <a href="https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/" target="_blank" rel="noopener">CAFES · post-election environmental platform review <span>↗</span></a>
+          <a href="https://thefulcrum.ca/news/ottawa-mayoral-candidates-clash-over-the-environmental-costs-of-growth/" target="_blank" rel="noopener">The Fulcrum · mayoral environmental debate coverage <span>↗</span></a>
+          <a href="https://ottawacitizen.com/news/mayor-mark-sutcliffe-promises/" target="_blank" rel="noopener">Ottawa Citizen · 2026 campaign promise roundup <span>↗</span></a>
+          <a href="https://popottawa.ca/leading-mayoral-candidates-debate-2026/" target="_blank" rel="noopener">2026 mayoral environmental debate <span>↗</span></a>
+          <a href="https://www.ottawalookout.com/p/ottawans-seeking-climate-change-policy-in-municipal-election-in-midst-of-increasing-weather-events" target="_blank" rel="noopener">Ottawa Lookout · climate and flood-policy coverage <span>↗</span></a>
+          <a href="https://lobbyist.ottawa.ca/search/searchlobbyist.aspx?lang=en" target="_blank" rel="noopener">Ottawa public Lobbyist Registry search <span>↗</span></a>
+        </div>
+        <p class="note-small">Reviewed scope: Ecology Ottawa’s election/survey/scan pages and linked election materials, the campaign platform, the named trackers, and selected local reporting. This is not a crawl of every page on those websites. No lobbying contacts have been imported or verified.</p>
+      </details>
+
+      <details class="note-panel">
+        <summary>Public affiliations and contact records</summary>
+        <div class="note-content">
+          <p>The City biography documents Sutcliffe’s former roles with the Ottawa Board of Trade, Invest Ottawa, and civic organizations; Ottawa Business Journal reporting documents his business and media background. These are historical public roles, not proof of present access, a private “inner circle,” or influence on a policy file.</p>
+          <p>No specific business-dinner attendance list or waste-file contact has been verified for this update. Any future entry should identify the date, attendees/client, subject, public record, and whether it predates the relevant policy step. A donor’s employer or shared event is not evidence of a client relationship or influence.</p>
+        </div>
+        <div class="source-links">
+          <a href="https://ottawa.ca/en/city-hall/mayor-and-city-councillors/mark-sutcliffe-mayor" target="_blank" rel="noopener">City of Ottawa · Mayor’s biography <span>↗</span></a>
+          <a href="https://www.obj.ca/article/local/entrepreneur-and-broadcaster-mark-sutcliffe-entering-ottawas-mayoral-race-sources" target="_blank" rel="noopener">Ottawa Business Journal · 2022 profile <span>↗</span></a>
+          <a href="https://lobbyist.ottawa.ca/search/searchlobbyist.aspx?lang=en" target="_blank" rel="noopener">Ottawa public Lobbyist Registry search <span>↗</span></a>
+        </div>
+      </details>
+
+      <details class="note-panel">
+        <summary>Download map files for QGIS</summary>
+        <div class="source-links">
+          <a href="data/ottawa_sutcliffe_arcgis_storymap.zip" download>ArcGIS StoryMaps upload kit · ZIP <span>↓</span></a>
+          <a href="data/ottawa_sutcliffe_environmental_votes.csv" download>Motion-by-motion vote CSV <span>↓</span></a>
+          <a href="data/ottawa_sutcliffe_environmental_votes.geojson" download>Annual Ottawa map layer · GeoJSON <span>↓</span></a>
+        </div>
+        <p class="note-small">The GeoJSON summarizes Ottawa-wide annual totals; it is not ward-level or motion-location data. The CSV contains 127 unreviewed keyword-candidate motions and official source links, with no geometry.</p>
+      </details>
+    </section>
+  </main>
+
+  <footer class="page-footer">
+    <span>Vote source: <a href="https://howtheyvoted.ca/" target="_blank" rel="noopener">HowTheyVoted.ca</a></span>
+    <span>Each record links to the City meeting source.</span>
+  </footer>
+  <script src="app.js?v=arcgis-layout-1"></script>
+</body>
+</html>

@@ -1,0 +1,542 @@
+[
+  {
+    "id": "trees-and-canopy",
+    "topic": "Trees & canopy",
+    "claim_headline": "1 million trees by the end of the first term",
+    "campaign_statement": "2022: plant one million trees in the first term (250,000 a year). In 2026, Sutcliffe called it “an ambitious promise” and said, “Forgive me for aiming high.” His new plan proposes using community groups, AI, and Forestry staff to identify public planting sites, a pilot rebate for mature private trees, and development-fee flexibility for preserving trees and natural features. No numeric replacement target appears in the campaign materials reviewed.",
+    "campaign_sources": [
+      {
+        "label": "2022 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+      },
+      {
+        "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+        "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "The Fulcrum · environmental debate report (published Sep. 29; updated Oct. 24, 2026)",
+        "url": "https://thefulcrum.ca/news/ottawa-mayoral-candidates-clash-over-the-environmental-costs-of-growth/"
+      }
+    ],
+    "tracker_statement": "Ottawa Accountability's 2022 promise card (last updated 2025-01-16) says the city planted about 88,000 trees annually and was about 900,000 short. The Fulcrum identifies Ottawa Accountability and, with Ecology Ottawa's scan through 2026-10-20, reports about 104,000 trees planted toward the million-tree goal and labels it stalled. CBC later reports about 320,000 under a broader City-approved-program count. These sources use different dates and counting boundaries; their totals are not directly comparable. CAFES later flags an unresolved question about how development-fee incentives would interact with the Tree Protection By-law.",
+    "tracker_sources": [
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan (research through Oct. 20)",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "The Fulcrum: 2026 mayoral growth debate coverage",
+        "url": "https://thefulcrum.ca/news/ottawa-mayoral-candidates-clash-over-the-environmental-costs-of-growth/"
+      },
+      {
+        "label": "Ottawa Accountability · Sutcliffe's 2022 promise tracker",
+        "url": "https://www.ottawaaccountability.ca/officials/mayor-ottawa"
+      },
+      {
+        "label": "CAFES · post-election review of the 2026 environmental platform",
+        "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+      }
+    ],
+    "progress": [
+      {
+        "claim": "One million trees by the end of the first term",
+        "status": "changed",
+        "status_label": "Target changed; original total not reached",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports the City confirmed about 320,000 trees planted through city-approved programs during the term; this excludes some development, infrastructure, private, and NCC planting. The campaign team described a pivot toward fewer, larger trees. Earlier tracker and scan totals use different dates or counting boundaries; sources do not reconcile them, so they should not be combined.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      }
+    ],
+    "votes": [
+      {
+        "source_motion_id": "422d6659c07d4e934b0a5f995d31d4ff",
+        "context": "For a process governing removal of city-owned trees. This is not a vote on the planting target.",
+        "minutes_status": "not_comparable"
+      }
+    ]
+  },
+  {
+    "id": "fleet-and-transit",
+    "topic": "Fleet & transit",
+    "claim_headline": "Electric or hybrid city fleet by 2030",
+    "campaign_statement": "2022: make the city vehicle fleet electric or hybrid by 2030, including police and emergency vehicles. The 2026 campaign reports 500 buses purchased, including zero-emission buses, and promises to complete the Green Fleet Strategy by 2035 rather than 2040, advance $1.3B+ in bus rapid transit and bus lanes, and buy 200 more buses by 2030. The 2035 wording does not specify whether it covers the same vehicles as the 2022 pledge.",
+    "campaign_sources": [
+      {
+        "label": "2022 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+      },
+      {
+        "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+        "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "The Fulcrum · environmental debate report (published Sep. 29; updated Oct. 24, 2026)",
+        "url": "https://thefulcrum.ca/news/ottawa-mayoral-candidates-clash-over-the-environmental-costs-of-growth/"
+      }
+    ],
+    "tracker_statement": "Ottawa Accountability's 2022 promise cards (last updated 2024-11-20) say EV-charger installation and fleet purchases were underway, electric buses were being added, and the promised 100 e-bike chargers had not been implemented. The Fulcrum's 2026 report still calls fleet electrification in progress; neither source gives final asset counts. These are not audits of the 2026 bus or 2035 fleet promises. No Sutcliffe survey response is posted by Ecology Ottawa.",
+    "tracker_sources": [
+      {
+        "label": "Ecology Ottawa 2022 mayoral survey responses",
+        "url": "https://www.ecologyottawa.ca/mayor"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral survey responses",
+        "url": "https://www.ecologyottawa.ca/mayoral_candidates"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "Ottawa Accountability · Sutcliffe's 2022 promise tracker",
+        "url": "https://www.ottawaaccountability.ca/officials/mayor-ottawa"
+      },
+      {
+        "label": "The Fulcrum · environmental debate report (published Sep. 29; updated Oct. 24, 2026)",
+        "url": "https://thefulcrum.ca/news/ottawa-mayoral-candidates-clash-over-the-environmental-costs-of-growth/"
+      }
+    ],
+    "progress": [
+      {
+        "claim": "Electric or hybrid city fleet by 2030",
+        "status": "changed",
+        "status_label": "Current timeline reported as 2040",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports the current city timeline for full electric-or-hybrid fleet conversion is 2040, later than the 2022 pledge. The 2026 platform separately promises to complete the Green Fleet Strategy by 2035; that newer commitment is forward-looking, and the sources reviewed do not establish that the fleet scope is identical.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          },
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          }
+        ]
+      },
+      {
+        "claim": "Buy 200 more buses by 2030",
+        "status": "not_assessed",
+        "status_label": "2026 promise; delivery not yet assessed",
+        "as_of": "2026 platform · term began 2026-11-15",
+        "detail": "This is a new-term commitment, not evidence that 200 buses have already been bought.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          }
+        ]
+      },
+      {
+        "claim": "Continue the transition from diesel buses to electric buses",
+        "status": "partial",
+        "status_label": "E-buses arriving; most were delayed",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports electric buses have been arriving, with most deliveries behind schedule because of supply-chain delays. This is progress on the 2022 transition pledge, not evidence that the full fleet has been converted.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      }
+    ],
+    "votes": [
+      {
+        "source_motion_id": "3df5d66853e50a4acbc19441e8aea6b2",
+        "context": "Against referring the zero-emission bus funding report to Transit Commission for review before Council considered it; the motion raised oversight and public-discussion concerns, not opposition to electric buses.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "09626823af7b3f9d3239e79428726c22",
+        "context": "For adding accessibility impacts and safeguards to the same zero-emission bus funding report.",
+        "minutes_status": "matched"
+      }
+    ]
+  },
+  {
+    "id": "renewable-energy",
+    "topic": "Renewable energy",
+    "claim_headline": "200 EV chargers · 100 e-bike chargers · $100M in building upgrades",
+    "campaign_statement": "2022: 200 EV chargers, 100 e-bike chargers, and an extra $100M for city-building energy upgrades. In 2026, the campaign proposed $400M over 10 years for City facilities, district heating with Hydro Ottawa, easier approvals for renewable generation and storage on designated lands, and solar-ready incentives in new housing.",
+    "campaign_sources": [
+      {
+        "label": "2022 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+      },
+      {
+        "label": "2026 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      }
+    ],
+    "tracker_statement": "Ottawa Accountability's building-upgrade card (last updated 2024-11-20) says the retrofit program had started and major-facility energy audits were complete; it gives no spending total against the $100M pledge. Separately, Ecology Ottawa's scan says Sutcliffe had not signed the CAFES / Environmental Defence Renewables-Ready Pledge by 2026-10-20. That sign-on test is not a score of all his energy policies.",
+    "tracker_sources": [
+      {
+        "label": "CAFES Ottawa / Environmental Defence pledge and signer list",
+        "url": "https://cafesottawa.ca/candidates-renewables-ready-pledge/"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "Ottawa Accountability · Sutcliffe's 2022 promise tracker",
+        "url": "https://www.ottawaaccountability.ca/officials/mayor-ottawa"
+      },
+      {
+        "label": "CAFES · post-election review of the 2026 environmental platform",
+        "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+      }
+    ],
+    "progress": [
+      {
+        "claim": "Enable Hydro Ottawa to install 200 EV charging stations",
+        "status": "reported_complete",
+        "status_label": "Reported complete by CBC",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports Hydro Ottawa added more than 200 EV chargers and describes the pledge as fulfilled. Ottawa Accountability's older card still said installation was in progress (last updated 2025-01-15). The newer report is a later status, but this page has not independently reconciled the agencies' station inventories.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          },
+          {
+            "label": "Ottawa Accountability · 2022 mayoral promise tracker",
+            "url": "https://www.ottawaaccountability.ca/officials/mayor-ottawa"
+          }
+        ]
+      },
+      {
+        "claim": "Enable Hydro Ottawa to install 100 e-bike charging stations",
+        "status": "no_recent_verification",
+        "status_label": "Last tracker update: not started",
+        "as_of": "Ottawa Accountability · 2024-11-20",
+        "detail": "Ottawa Accountability said the program had not been implemented. No newer delivery count was found in the sources reviewed; this is not a verified current inventory.",
+        "sources": [
+          {
+            "label": "Ottawa Accountability · 2022 mayoral promise tracker",
+            "url": "https://www.ottawaaccountability.ca/officials/mayor-ottawa"
+          }
+        ]
+      },
+      {
+        "claim": "Deliver an additional $100M in city-building energy upgrades over four years",
+        "status": "disputed",
+        "status_label": "Amount disputed; no reconciled total",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports $21M spent through dedicated climate and resiliency programs. The campaign team says that figure excludes energy-efficiency work in other departments. The sources reviewed do not provide a reconciled total against the pledge.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      }
+    ],
+    "votes": [
+      {
+        "source_motion_id": "a7778c4e1156a605412d0e885200002b",
+        "context": "For municipal support for a South March battery-storage project so it could pursue an electricity-system contract.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "942f7cd7fcc842fc1cf3f7f66dee973c",
+        "context": "Against a zoning amendment for a different battery-storage proposal on farmland at Marchurst Road; the motion cited outstanding concerns and followed a committee refusal.",
+        "minutes_status": "matched"
+      }
+    ]
+  },
+  {
+    "id": "climate-and-flood-resilience",
+    "topic": "Climate & flood resilience",
+    "claim_headline": "Climate targets, building standards, generators, and resilience",
+    "campaign_statement": "2022: public emissions reporting, disaster-recovery planning, and more emergency generators. The 2026 campaign page reports $1.1B+ invested in climate initiatives, $96M allocated to 2026 infrastructure, city emissions down 26%, and per-capita emissions down 19% versus 2012; these are campaign figures, not independently recalculated here. Its next-term plan prioritizes $500M over four years for climate-resilient infrastructure to reduce the costs of storms, plus $500,000 for generator transfer switches, retrofit/adaptation loans, community resilience grants, and a cool-pavement pilot.",
+    "campaign_sources": [
+      {
+        "label": "2022 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+      },
+      {
+        "label": "2026 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+      },
+      {
+        "label": "CTV / CFRA Oct. 14, 2026 mayoral debate",
+        "url": "https://www.ctvnews.ca/ottawa/article/cost-of-living-issues-dominate-mayoral-debate-on-ctv-news-ottawa/"
+      },
+      {
+        "label": "CAFES · post-election review of the 2026 environmental platform",
+        "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+      }
+    ],
+    "tracker_statement": "Ecology Ottawa's volunteer scan covers published material through 2026-10-20. It describes the platform as focused on adaptation/resilience and notes no explicit forward emissions-reduction target or survey response on Energy Evolution/net zero. That is a gap in the reviewed materials, not opposition and not a contradiction of the campaign's historical emissions claim. CAFES also notes no tenant heat-bylaw commitment.",
+    "tracker_sources": [
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral survey responses",
+        "url": "https://www.ecologyottawa.ca/mayoral_candidates"
+      },
+      {
+        "label": "CAFES · post-election review of the 2026 environmental platform",
+        "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+      }
+    ],
+    "progress": [
+      {
+        "claim": "Make all new City buildings net-zero",
+        "status": "not_met",
+        "status_label": "Current policy does not require the pledge",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports that City policy still requires LEED certification, not net-zero performance for all new City buildings.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      },
+      {
+        "claim": "Add emergency generators to more City buildings",
+        "status": "reported_complete",
+        "status_label": "CBC reports promise kept",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC includes this among the environmental commitments Sutcliffe kept; its review does not give a facility count here.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      },
+      {
+        "claim": "Stop purchasing single-use plastics for City operations",
+        "status": "reported_complete",
+        "status_label": "CBC reports promise kept",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC includes the commitment among those kept; this is a report of the City's purchasing policy, not a claim that all single-use plastic use across Ottawa ended.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      },
+      {
+        "claim": "Establish a Mayor's roundtable on the environment",
+        "status": "reported_complete",
+        "status_label": "CBC reports roundtable established",
+        "as_of": "CBC review · 2026",
+        "detail": "The reviewed report says the roundtable was set up; it does not assess its current activity or policy impact.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      },
+      {
+        "claim": "Apply a climate lens to $500M of resilient infrastructure and install generator transfer switches",
+        "status": "not_assessed",
+        "status_label": "2026 promise; delivery not yet assessed",
+        "as_of": "2026 platform · term began 2026-11-15",
+        "detail": "These are new-term commitments. The earlier campaign's reported generator work is a different promise and does not prove that the new transfer-switch pledge has been delivered.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          }
+        ]
+      }
+    ],
+    "votes": [
+      {
+        "source_motion_id": "ab98e3df10f75e4d8839d617b053d6e7",
+        "context": "For the 2023 annual status update on the Climate Change Master Plan. This predates and is not a vote on the later $500M campaign pledge.",
+        "minutes_status": "matched"
+      }
+    ]
+  },
+  {
+    "id": "urban-growth-and-nature",
+    "topic": "Urban growth & nature",
+    "claim_headline": "Protect natural lands while directing urban growth",
+    "campaign_statement": "The 2026 plan proposes stronger Official Plan protection for Poet's Path, farmland, wetlands, and natural-heritage areas, plus updated wetland designations and doubled natural-heritage acquisition investment. In a growth debate, Sutcliffe argued for intensification and said no boundary expansion was approved during his term. The Fulcrum reports that Council under him voted down an attempt to reverse Tewin's earlier approval; this does not establish a personal Sutcliffe vote for Tewin.",
+    "campaign_sources": [
+      {
+        "label": "2026 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      }
+    ],
+    "tracker_statement": "Ecology Ottawa's scan (published material through 2026-10-20) and The Fulcrum report the competing growth claims. No linked roll-call record establishes Sutcliffe's personal vote on the Tewin-related Council action, so this comparison does not infer one. The Flewellyn/Shea boundary vote is a separate decision and its City-minutes audit has no member-level roll call.",
+    "tracker_sources": [
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "The Fulcrum: 2026 mayoral growth debate coverage",
+        "url": "https://thefulcrum.ca/news/ottawa-mayoral-candidates-clash-over-the-environmental-costs-of-growth/"
+      },
+      {
+        "label": "Ottawa Accountability · Sutcliffe's 2022 promise tracker",
+        "url": "https://www.ottawaaccountability.ca/officials/mayor-ottawa"
+      }
+    ],
+    "progress": [
+      {
+        "claim": "Protect Poet's Path, farmland, wetlands, and natural-heritage areas; double acquisition investment",
+        "status": "not_assessed",
+        "status_label": "New-term pledge · no delivery assessment",
+        "as_of": "Research checked · 2026-12-10",
+        "detail": "The 2026 platform is forward-looking. This review found no post-term implementation update; treat the pledge as not assessed, not as evidence that no work has begun. The separate Flewellyn/Shea boundary vote is not a proxy for delivery of these commitments.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          }
+        ]
+      }
+    ],
+    "votes": [
+      {
+        "source_motion_id": "e46ec15cff53d7e0fcb683e2ddd8176d",
+        "context": "For refusing a separate urban-boundary expansion request at Flewellyn and Shea roads. It was not the Tewin decision; the official minutes have no comparable member-level roll call.",
+        "minutes_status": "not_comparable"
+      }
+    ]
+  },
+  {
+    "id": "waste-and-water",
+    "topic": "Waste & waterways",
+    "claim_headline": "Waste-to-energy over a new landfill or Trail Road expansion",
+    "campaign_statement": "The 2022 platform said Ottawa should investigate and adopt proven zero-emission waste-to-energy technology rather than add a new landfill site or expand Trail Road. The 2026 platform proposed discounted composters and collecting the resulting soil for community gardens. At the Oct. 14, 2026 debate, Ecology Ottawa's scan reports Sutcliffe said the long-term options were still under study; that is not a settled endorsement of either option.",
+    "campaign_sources": [
+      {
+        "label": "2022 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+      },
+      {
+        "label": "2026 Sutcliffe campaign environment plan (archived)",
+        "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+      },
+      {
+        "label": "CTV / CFRA Oct. 14, 2026 mayoral debate",
+        "url": "https://www.ctvnews.ca/ottawa/article/cost-of-living-issues-dominate-mayoral-debate-on-ctv-news-ottawa/"
+      },
+      {
+        "label": "CBC · review of 2022 promises",
+        "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+      }
+    ],
+    "tracker_statement": "The latest reviewed reporting shows the file has advanced, but the final waste system remains undecided. CBC reports Ottawa bought a new landfill site and is applying to expand Trail Road while also studying waste-to-energy. At a Dec. 3 public information session, City staff described two options that both include landfill capacity; consultation closes Dec. 14 and a business case is expected in early 2027. This sequence establishes policy stages, not why one option or pledge received priority. No current delivery status was located for the 2022 sewage-reporting promise.",
+    "tracker_sources": [
+      {
+        "label": "Ecology Ottawa 2026 mayoral environment scan",
+        "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
+      },
+      {
+        "label": "Ecology Ottawa 2026 mayoral survey responses",
+        "url": "https://www.ecologyottawa.ca/mayoral_candidates"
+      },
+      {
+        "label": "CAFES · post-election review of the 2026 environmental platform",
+        "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+      },
+      {
+        "label": "CBC · review of 2022 promises",
+        "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+      },
+      {
+        "label": "Capital Current · Ottawa's waste-options consultation (Dec. 2026)",
+        "url": "https://capitalcurrent.ca/health-environmental-concerns-raised-as-the-city-of-ottawa-considers-burning-its-garbage/"
+      }
+    ],
+    "progress": [
+      {
+        "claim": "Waste-to-energy rather than new landfill or Trail Road expansion",
+        "status": "diverged",
+        "status_label": "Actions diverge; final system decision remains open",
+        "as_of": "Capital Current · Dec. 2026",
+        "detail": "CBC reports the City acquired a new landfill site and is applying to expand Trail Road while incineration remains under study. Capital Current reports the Dec. 3 consultation compared two options that both include landfill capacity; the business case is expected in early 2027. These are institutional actions and do not, by themselves, establish the Mayor's motive or a final technology choice.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          },
+          {
+            "label": "Capital Current · Ottawa's waste-options consultation (Dec. 2026)",
+            "url": "https://capitalcurrent.ca/health-environmental-concerns-raised-as-the-city-of-ottawa-considers-burning-its-garbage/"
+          }
+        ]
+      },
+      {
+        "claim": "Use the appropriate amount of road salt",
+        "status": "partial",
+        "status_label": "Real-time application pilot launched",
+        "as_of": "CBC review · 2026",
+        "detail": "CBC reports staff launched a pilot in 2023 to review and adjust salt application rates in real time. The reviewed sources do not report the pilot's current coverage or measured salt reduction.",
+        "sources": [
+          {
+            "label": "CBC · review of 2022 promises",
+            "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      },
+      {
+        "claim": "Report sewage overflows and river water quality in real time",
+        "status": "unknown",
+        "status_label": "No current delivery evidence found",
+        "as_of": "Reviewed sources · 2026-12-10",
+        "detail": "The sources checked for this update did not establish whether the promised real-time reporting is operating. Unknown is not a finding of no action.",
+        "sources": [
+          {
+            "label": "2022 Sutcliffe campaign environment plan (archived)",
+            "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+          }
+        ]
+      }
+    ],
+    "votes": [
+      {
+        "source_motion_id": "2f45c28c50c861bab48005af2cfd92ca",
+        "context": "For the Jan. 14, 2026, 20–5 resolution authorizing the City Manager to negotiate and execute an asset purchase agreement for the Capital Region Resource Recovery Centre, approving purchase-price and closing-cost budget authority, and requiring a public report after closing. The City-minutes audit matched the tracker roll call. This vote authorized a site acquisition; it did not select incineration or settle the long-term waste technology.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "7e17d7b0f0ccf849b0903b0cc52407b8",
+        "context": "Against an amendment setting a two-item, every-two-weeks garbage limit with 15 free tags.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "b2c53c09cfd1f34109dbe543bf73901c",
+        "context": "For an independent review of waste-projection data and ongoing diversion reporting. These 2023 curbside-policy votes do not decide the later landfill or waste-to-energy question.",
+        "minutes_status": "matched"
+      }
+    ]
+  }
+]
