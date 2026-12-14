@@ -1,5 +1,6 @@
 const PAGE_SIZE = 16;
 const MAYOR = "M. Sutcliffe";
+const DATA_VERSION = "reviewed-audit-3";
 const state = {
   motions: [],
   excludedMotions: [],
@@ -34,10 +35,10 @@ function compareMotions(left, right) {
 
 async function loadData() {
   const [rowsResponse, motionsResponse, summaryResponse, campaignsResponse] = await Promise.all([
-    fetch("data/ottawa_all_votes_since_2022.json", { cache: "no-store" }),
-    fetch("data/ottawa_environmental_motions.json", { cache: "no-store" }),
-    fetch("data/ottawa_all_votes_summary_since_2022.json", { cache: "no-store" }),
-    fetch("data/campaign_commitments.json", { cache: "no-store" }),
+    fetch(`data/ottawa_all_votes_since_2022.json?v=${DATA_VERSION}`, { cache: "no-store" }),
+    fetch(`data/ottawa_environmental_motions.json?v=${DATA_VERSION}`, { cache: "no-store" }),
+    fetch(`data/ottawa_all_votes_summary_since_2022.json?v=${DATA_VERSION}`, { cache: "no-store" }),
+    fetch(`data/campaign_commitments.json?v=${DATA_VERSION}`, { cache: "no-store" }),
   ]);
   for (const response of [rowsResponse, motionsResponse, summaryResponse, campaignsResponse]) {
     if (!response.ok) throw new Error(`Data request failed: HTTP ${response.status}`);
