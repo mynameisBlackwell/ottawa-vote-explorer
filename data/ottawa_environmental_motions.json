@@ -34,7 +34,24 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "climate": [
+        "motion text"
+      ],
+      "climate change": [
+        "motion text"
+      ],
+      "environmental": [
+        "motion text"
+      ],
+      "parkland": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion explicitly objects to Bill 23’s reduction in environmental oversight and cites ecosystem loss, climate impacts, flooding risk, and parkland. Sutcliffe’s vote was on this provincial-response motion.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2022-12-07",
@@ -62,7 +79,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "river": [
+        "motion text"
+      ],
+      "trees": [
+        "motion text"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: the Rideau River and trees appear only as location and safety context for a tobogganing motion. The motion is about recreation and injury prevention, not environmental policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2022-12-14",
@@ -96,7 +124,20 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "climate": [
+        "motion text"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this vote sets the 2023 budget process and directions. A proposed transit-fare increase appears in the background, but the motion is not a decision on the fare or an environmental measure.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-01-25",
@@ -135,7 +176,33 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "agenda title",
+        "motion text"
+      ],
+      "buses": [
+        "summary"
+      ],
+      "emission": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ],
+      "zero emission bus": [
+        "agenda title",
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The division concerns whether to refer a report about funding Ottawa’s zero-emission bus program for further Transit Commission review. It is an environmental transit issue, but this vote was about the review process, not whether to buy or operate the buses.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-02-01",
@@ -180,7 +247,42 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "battery": [
+        "motion text"
+      ],
+      "bus": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "buses": [
+        "motion text",
+        "summary"
+      ],
+      "electric": [
+        "motion text",
+        "summary"
+      ],
+      "emission": [
+        "agenda title",
+        "motion text"
+      ],
+      "oc transpo": [
+        "motion text"
+      ],
+      "transit": [
+        "agenda tags"
+      ],
+      "zero emission bus": [
+        "agenda title",
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This amendment to the zero-emission bus funding report adds accessibility and pedestrian-safety information. Its environmental link is the electric-bus program; the vote does not establish that the safety changes were implemented.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-02-08",
@@ -206,7 +308,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The amendment calls Wellington Street a sustainable transportation corridor and requires a traffic study and report. This is a study-process vote, not approval of a final street design or an emissions result.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-02-08",
@@ -232,7 +342,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion asks the federal government to pursue seasonal or event-specific road closures with local business partners. It is an event-management request, not the separate sustainable-transportation-corridor study.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-03-01",
@@ -262,7 +380,23 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "buses": [
+        "summary"
+      ],
+      "oc transpo": [
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This budget motion makes OC Transpo fares free for children aged 8–12. Transit access can support alternatives to car trips, but the vote does not show whether travel mode or emissions changed.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-03-01",
@@ -288,7 +422,17 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This is a vote on the Transit Commission’s draft capital budget. Transit infrastructure can support lower-car travel, but the archived motion is only a budget line and does not identify a specific environmental project or emissions result.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-03-07",
@@ -324,7 +468,22 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "agenda title",
+        "summary"
+      ],
+      "contaminated land": [
+        "summary"
+      ],
+      "environment": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The application seeks a brownfield grant to remediate contaminated land before redevelopment. Sutcliffe’s vote concerns cleanup funding, not a finding that remediation was completed.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-12",
@@ -352,7 +511,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "forest": [
+        "motion text"
+      ],
+      "tree": [
+        "motion text"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: the motion recounts an earlier red-pine forest dispute as background, but this vote asks for briefings on airport growth and performance. It does not decide tree removal, forest protection, or an environmental condition on the grant.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-18",
@@ -389,7 +559,29 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "climate": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "climate change": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "emissions": [
+        "summary"
+      ],
+      "environment": [
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion is the annual status update on Ottawa’s Climate Change Master Plan and its emissions-reduction work. It is not a vote on the later $500 million campaign commitment.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-26",
@@ -423,7 +615,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environmental": [
+        "motion text"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion asks staff to report the findings of a Municipal Class Environmental Assessment for the former railway bridge. It advances an assessment process; it does not itself designate the bridge or decide a construction option.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-26",
@@ -440,7 +643,8 @@
     "environment_terms": [
       "active transportation",
       "bike",
-      "transit"
+      "transit",
+      "transportation master plan"
     ],
     "environment_categories": [
       {
@@ -449,11 +653,33 @@
         "matched_terms": [
           "active transportation",
           "bike",
-          "transit"
+          "transit",
+          "transportation master plan"
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "active transportation": [
+        "motion text"
+      ],
+      "bike": [
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ],
+      "transportation master plan": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This division is within Transportation Master Plan Part 1, which sets city policy for transit and active transportation. The connection is the plan’s transport-mode choices; this vote is not a measured emissions outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-26",
@@ -475,7 +701,8 @@
       "environment",
       "environmental",
       "greenhouse",
-      "transit"
+      "transit",
+      "transportation master plan"
     ],
     "environment_categories": [
       {
@@ -492,7 +719,8 @@
         "id": "transport_mobility",
         "label": "Transportation & Mobility",
         "matched_terms": [
-          "transit"
+          "transit",
+          "transportation master plan"
         ]
       },
       {
@@ -504,7 +732,45 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "climate": [
+        "motion text"
+      ],
+      "climate change": [
+        "motion text"
+      ],
+      "emission": [
+        "motion text"
+      ],
+      "emissions": [
+        "motion text",
+        "summary"
+      ],
+      "environment": [
+        "summary",
+        "agenda tags"
+      ],
+      "environmental": [
+        "motion text"
+      ],
+      "greenhouse": [
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ],
+      "transportation master plan": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This Transportation Master Plan motion expressly addresses climate, greenhouse-gas emissions, and sustainable transportation. It is a policy-plan vote, not proof that the plan’s targets were achieved.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-26",
@@ -519,18 +785,33 @@
     "motion_summary": "The city's Transportation Master Plan proposes to eventually remove King Edward and Rideau Streets from truck routes in downtown Ottawa to improve quality of life for residents who have dealt with heavy truck traffic for decades.",
     "motion_result": "",
     "environment_terms": [
-      "transit"
+      "transit",
+      "transportation master plan"
     ],
     "environment_categories": [
       {
         "id": "transport_mobility",
         "label": "Transportation & Mobility",
         "matched_terms": [
-          "transit"
+          "transit",
+          "transportation master plan"
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ],
+      "transportation master plan": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The motion concerns removing downtown streets from the truck-route network and reducing interprovincial truck traffic. That has a plausible air-quality and transport-planning connection, but the motion does not set an emissions target.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-04-26",
@@ -548,7 +829,8 @@
       "buses",
       "intensification",
       "land use",
-      "transit"
+      "transit",
+      "transportation master plan"
     ],
     "environment_categories": [
       {
@@ -564,11 +846,34 @@
         "label": "Transportation & Mobility",
         "matched_terms": [
           "buses",
-          "transit"
+          "transit",
+          "transportation master plan"
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "buses": [
+        "summary"
+      ],
+      "intensification": [
+        "motion text"
+      ],
+      "land use": [
+        "motion text"
+      ],
+      "transit": [
+        "summary",
+        "agenda tags"
+      ],
+      "transportation master plan": [
+        "agenda title",
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This Transportation Master Plan amendment links growth and intensification with a higher share of sustainable transportation investment. The environmental pathway is reduced car dependence; the vote does not measure that effect.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-05-10",
@@ -605,7 +910,26 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "climate": [
+        "motion text"
+      ],
+      "climate change": [
+        "motion text"
+      ],
+      "energy": [
+        "motion text",
+        "summary"
+      ],
+      "environment": [
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion delays Ottawa’s High Performance Development Standard, which concerns energy efficiency and green-building requirements. Sutcliffe’s vote was about timing and provincial code changes, not a vote to reject every standard.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-06-14",
@@ -637,7 +961,27 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "agenda title",
+        "motion text"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "garbage": [
+        "summary"
+      ],
+      "waste": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This division concerns the Curbside Waste Diversion Policy and a proposed pay-as-you-throw approach. Waste prevention and landfill diversion are the direct environmental connection; the motion was not a general climate policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-06-14",
@@ -680,7 +1024,37 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "agenda title",
+        "motion text"
+      ],
+      "energy": [
+        "motion text"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "garbage": [
+        "motion text",
+        "summary"
+      ],
+      "recycling": [
+        "motion text"
+      ],
+      "waste": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "waste to energy": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion sets a household garbage limit as part of Ottawa’s curbside waste-diversion policy. It is directly about waste volume and diversion, not a vote on the later waste-to-energy question.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-06-14",
@@ -723,7 +1097,37 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "agenda title",
+        "motion text"
+      ],
+      "energy": [
+        "motion text"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "garbage": [
+        "motion text",
+        "summary"
+      ],
+      "recycling": [
+        "motion text",
+        "summary"
+      ],
+      "waste": [
+        "agenda title",
+        "motion text"
+      ],
+      "waste to energy": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This motion supports recycling and organics diversion within the curbside waste policy. The environmental connection is reducing residual garbage; the vote does not establish the resulting diversion rate.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-06-14",
@@ -751,7 +1155,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "agenda title"
+      ],
+      "waste": [
+        "agenda title"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This is a separate recorded division under the Curbside Waste Diversion Policy. The saved archive omits the amendment text, so the exact proposal cannot be characterized; the agenda item itself is a household-waste policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-06-14",
@@ -779,7 +1194,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "agenda title"
+      ],
+      "waste": [
+        "agenda title"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This is a separate recorded division under the Curbside Waste Diversion Policy. The saved archive omits the amendment text, so the exact proposal cannot be characterized; the agenda item itself is a household-waste policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-06-14",
@@ -811,7 +1237,27 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "agenda title",
+        "motion text"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "recycling": [
+        "summary"
+      ],
+      "waste": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion asks staff to study additional waste-reduction options, including clear bags and keeping organics out of garbage. It is directly about waste diversion, but it orders a study rather than adopting those measures.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-07-04",
@@ -837,7 +1283,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: these are planning-application votes for 1280 Trim Road. The archived motion text identifies a development application but no environmental protection, agricultural-land, or sustainable-transport issue.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-07-12",
@@ -863,7 +1317,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: these are planning-application votes for 1280 Trim Road. The archived motion text identifies a development application but no environmental protection, agricultural-land, or sustainable-transport issue.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-07-12",
@@ -899,7 +1361,21 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfields": [
+        "agenda title"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "environmental": [
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This failed procedural motion sought to waive the rules so two brownfield-grant applications could be considered sooner. It concerns contaminated-site cleanup, but the vote did not award or deny either grant.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-09-27",
@@ -925,7 +1401,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this site-specific zoning amendment permits two apartment towers at 1081 Carling Avenue. The motion text identifies no environmental condition or sustainable-transport measure.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-09-27",
@@ -965,7 +1449,29 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "active transportation": [
+        "motion text"
+      ],
+      "cycling": [
+        "summary"
+      ],
+      "land use": [
+        "agenda tags"
+      ],
+      "lrt": [
+        "motion text"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The amendment requires all-season walking and cycling connections to Lincoln Fields transit station. The environmental link is active transportation and access to transit; the vote does not establish that the paths were built.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-09-27",
@@ -995,7 +1501,21 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "motion text"
+      ],
+      "brownfields": [
+        "agenda title"
+      ],
+      "contaminated soil": [
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion concerns whether two pre-suspension brownfield applications may proceed for grants to clean up contaminated soil. It is remediation-related development finance, not a direct campaign-promise vote.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1021,7 +1541,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This division advances the Lansdowne 2.0 Official Plan and zoning changes. The environmental relevance is the land-use authorization for a redevelopment whose separate motions address green-space loss and parkland; this vote is not itself an environmental safeguard.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1072,7 +1600,37 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "biodiversity": [
+        "motion text"
+      ],
+      "climate": [
+        "motion text"
+      ],
+      "climate lens": [
+        "motion text"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "green space": [
+        "motion text",
+        "summary"
+      ],
+      "greenspace": [
+        "motion text"
+      ],
+      "land use": [
+        "agenda tags"
+      ],
+      "stormwater": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion explicitly weighs the proposed loss of about 50,000 square feet of public green space and cites stormwater infiltration, biodiversity habitat, and the City’s climate lens. Sutcliffe voted against this green-space amendment.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1100,7 +1658,19 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "greenspace": [
+        "motion text"
+      ],
+      "parkland": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion challenges the Lansdowne redevelopment’s parkland-fee exemption while noting a net loss of existing parkland. The vote concerns parkland policy and public green space, not an ecological assessment of the site.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1126,7 +1696,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion sets Lansdowne redevelopment criteria that explicitly address car ownership, parking supply, and traffic congestion. Those are transport-demand issues with possible emissions effects; the vote does not measure mode shift.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1152,7 +1730,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "greenspace": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion directs staff to explore options to preserve and enhance active green space around Lansdowne’s event centre and great lawn. It asks for design options, not a guaranteed increase in protected green space.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1178,7 +1764,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded from the substantive vote total: this procedural motion closes debate on the Lansdowne redevelopment plan. It does not decide the separate motions about green space, parkland fees, or transport.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1212,7 +1806,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ],
+      "lrt": [
+        "motion text"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion creates a community-benefits negotiation process for Lansdowne. Its LRT reference is an example of another project, not an environmental or transit decision in this motion.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-08",
@@ -1242,7 +1847,23 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "active transportation": [
+        "motion text"
+      ],
+      "oc transpo": [
+        "motion text"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The motion directs staff to plan traffic and transit management for Lansdowne events. The environmental connection is transport planning and possible car-trip demand; it does not require a mode-share or emissions target.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-22",
@@ -1268,7 +1889,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion restructures Ottawa’s Brownfield Redevelopment program, which funds cleanup of contaminated industrial sites. Its housing conditions also make this a development-finance decision, not a direct environmental pledge.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-22",
@@ -1296,7 +1925,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "motion text"
+      ],
+      "complete communities": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This division concerns outstanding Brownfield Redevelopment grants for contaminated-site cleanup. The environmental connection is remediation funding; it is not a vote on a specific cleanup result.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-22",
@@ -1322,7 +1962,16 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion concerns the City’s Brownfield grant program and remediation-funding rules for contaminated sites. It also addresses the public cost of redevelopment, so the vote should not be read as a simple environmental endorsement.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-22",
@@ -1348,7 +1997,16 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This motion would cap Community Improvement Plan grants, including funding for brownfield remediation. Its environmental connection is indirect through the amount of public support available for contaminated-site cleanup.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-22",
@@ -1374,7 +2032,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda title",
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion concerns Ottawa’s long-range transit funding plan. Reliable public transit can provide an alternative to car travel, but the vote itself sets no service, mode-shift, or emissions target.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-11-22",
@@ -1402,7 +2071,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "intensification": [
+        "motion text"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The motion permits greater building heights along minor corridors as an intensification policy. Compact growth can reduce pressure for outward expansion, but this vote does not require environmental performance or demonstrate that result.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-12-06",
@@ -1432,7 +2112,23 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "buses": [
+        "summary"
+      ],
+      "oc transpo": [
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This division concerns OC Transpo’s draft capital budget, including buses and transit infrastructure. Transit investment can support lower-car travel; the archived motion does not identify a specific zero-emission purchase.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-12-06",
@@ -1464,7 +2160,26 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "motion text"
+      ],
+      "lrt": [
+        "motion text"
+      ],
+      "oc transpo": [
+        "motion text"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This budget amendment would freeze transit fares. Affordability can affect transit use and car-trip choices, but the vote does not show that ridership or emissions changed.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2023-12-06",
@@ -1490,7 +2205,49 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion asks Ontario’s Auditor General to investigate alleged influence on the Rideau Valley Conservation Authority’s cut-and-fill permit decision. It concerns environmental decision-making oversight, not the permit outcome itself.",
+    "environmental_review_status": "reviewed"
+  },
+  {
+    "date": "2024-02-07",
+    "meeting_id": "893b6eb0-adc5-46b8-a6ca-5fa30b5190e0",
+    "meeting_name": "City Council",
+    "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=893b6eb0-adc5-46b8-a6ca-5fa30b5190e0&Agenda=PostMinutes&lang=English",
+    "agenda_item_number": "11.1",
+    "agenda_item_title": "Motion – Ditch Infill Notifications for 4644, 4634 & 4652 Anderson Road",
+    "motion_number": 1,
+    "source_motion_id": "6b30fe5a264b66e3b06f34ba38c2e63e",
+    "motion_text": "Committee recommendation(s)\nThat Council approve:",
+    "motion_summary": "The city is requiring property owners at 4644, 4634, and 4652 Anderson Road in Osgoode to be notified before ditches on their properties are filled in by the city.",
+    "motion_result": "",
+    "environment_terms": [
+      "ditch infill"
+    ],
+    "environment_categories": [
+      {
+        "id": "land_use_green_infrastructure",
+        "label": "Land Use & Green Infrastructure",
+        "matched_terms": [
+          "ditch infill"
+        ]
+      }
+    ],
+    "environment_term_sources": {
+      "ditch infill": [
+        "agenda title"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion requires advance notice before municipal ditch infill at three properties. Ditch infill can alter drainage, but the recorded decision is a notification requirement, not a water-quality or habitat safeguard.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-04-03",
@@ -1516,7 +2273,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "motion text"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this Housing Accelerator Fund motion allocates affordable-housing funding. Transit appears only as general context; the motion does not make an environmental, transit-service, or emissions decision.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-04-03",
@@ -1542,7 +2307,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this is a site-specific height amendment for 270 Lamarche Avenue. The broad Land Use & Planning tag is not evidence of an environmental issue, and the motion text identifies no environmental protection or transport policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-05-01",
@@ -1568,7 +2341,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this Mooney’s Bay Hill motion concerns a recreation activity and safety. The park and river are location context, not a decision about conservation, habitat, or environmental policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-09-04",
@@ -1598,7 +2379,22 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "summary"
+      ],
+      "oc transpo": [
+        "motion text"
+      ],
+      "transit": [
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this financial-challenges report concerns federal property payments and municipal revenues. Transit is mentioned as an operational pressure, but the motion does not decide a transit or environmental measure.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-09-18",
@@ -1634,7 +2430,22 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environmental": [
+        "motion text"
+      ],
+      "oc transpo": [
+        "motion text"
+      ],
+      "transit": [
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion directs OC Transpo to analyze ridership and future off-peak service, with transit’s environmental-sustainability role stated in the motion. It is a service-and-data decision, not a measured emissions outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-09-18",
@@ -1662,7 +2473,19 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "buses": [
+        "summary"
+      ],
+      "transit": [
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded from the substantive vote total: this division sustains the Mayor’s procedural ruling on whether the transit-frequency motion could proceed. It did not decide the proposed service level.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-09-18",
@@ -1690,7 +2513,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "lrt": [
+        "motion text"
+      ],
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion directs staff to restore weekday off-peak Line 1 service to seven-minute frequency while collecting ridership data. More frequent transit may support alternatives to car travel, but no emissions effect was measured.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-10-02",
@@ -1724,7 +2558,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "emissions": [
+        "summary"
+      ],
+      "environment": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "These divisions concern Ottawa’s vehicle-idling by-law and the permitted idling time. The connection is direct because idling produces local air pollution and emissions; the motions do not quantify the change.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-10-02",
@@ -1752,7 +2597,19 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "air quality": [
+        "motion text"
+      ],
+      "environment": [
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "These divisions concern Ottawa’s vehicle-idling by-law and the permitted idling time. The connection is direct because idling produces local air pollution and emissions; the motions do not quantify the change.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-10-16",
@@ -1786,7 +2643,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion approves an update to Ottawa’s Site Alteration By-law, which regulates changes to land and earthworks. The environmental link is land alteration and potential drainage/erosion effects; the archived motion does not specify a particular safeguard.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-10-16",
@@ -1812,7 +2680,17 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "river": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: “River” is the road name in this intersection-signal motion. It concerns left-turn safety signals, not the Rideau River, water quality, or environmental policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-10-30",
@@ -1842,7 +2720,23 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "diversion": [
+        "motion text"
+      ],
+      "garbage": [
+        "motion text",
+        "summary"
+      ],
+      "waste": [
+        "agenda title",
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This is a vote on Ottawa’s Solid Waste Services By-law and household garbage limits. The environmental connection is waste reduction and diversion; the vote is not a decision on a later waste-to-energy facility.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-10-30",
@@ -1868,7 +2762,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this Official Plan amendment limits emergency shelters in Ward 12. The Land Use & Planning tag is broad; the motion contains no environmental or sustainable-transport policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-11-13",
@@ -1894,7 +2796,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this Lincoln Fields amendment requires ground-floor non-residential uses. It is a site-design rule, but the motion does not address transit service, active transportation, green space, or environmental protections.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-12-03",
@@ -1920,7 +2830,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this vote concerns an initial property acquisition at 5689 Ferry Road and does not identify a conservation purpose. A later, separate motion on the property expressly preserves land for conservation and is included.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2024-12-11",
@@ -1946,7 +2864,17 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This is a vote on the 2025 Transit Committee budget. Transit service and infrastructure can provide an alternative to car travel, but the budget vote is not a specific emissions or zero-emission-fleet decision.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-03-04",
@@ -1972,7 +2900,16 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "oc transpo": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion concerns the City’s use of the X social-media platform. OC Transpo appears as unrelated communications context, not as a transport or environmental decision.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-03-04",
@@ -1998,7 +2935,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "summary"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion requests an accessibility review of the Lansdowne site. Accessible transportation is a social-access issue here; the motion does not address sustainable transport or environmental performance.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-03-26",
@@ -2034,7 +2979,21 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "environmental": [
+        "summary"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This motion divides the 5689 Ferry Road property and preserves the main parcel for conservation. The vote is directly about land conservation, not the earlier property-acquisition step.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-04-16",
@@ -2060,7 +3019,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this is a site-specific zoning refusal for 4200 March Road. The archived motion does not identify an environmental, agricultural-preservation, or sustainable-transport basis.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-04-16",
@@ -2094,7 +3061,19 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ],
+      "transit": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The motion proposes minimum vehicle parking in suburban areas it says lack sufficient transit. Parking supply and transit access can shape car dependence, but the vote did not assess emissions; inclusion is not an endorsement of the motion.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-04-16",
@@ -2120,7 +3099,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This vote defers construction of a multi-use path until it can be considered alongside Airport Parkway widening. The path is active-transport infrastructure; the vote is about timing, not a final decision to build or cancel it.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-04-16",
@@ -2136,7 +3123,8 @@
     "motion_result": "",
     "environment_terms": [
       "cycling",
-      "transit"
+      "transit",
+      "transportation master plan"
     ],
     "environment_categories": [
       {
@@ -2144,11 +3132,27 @@
         "label": "Transportation & Mobility",
         "matched_terms": [
           "cycling",
-          "transit"
+          "transit",
+          "transportation master plan"
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "cycling": [
+        "summary"
+      ],
+      "transit": [
+        "agenda tags"
+      ],
+      "transportation master plan": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This separate motion delays a decision on the Airport Parkway walking-and-cycling path until the Transportation Master Plan process. It concerns active-transport access, but does not settle the path’s eventual construction.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-05-28",
@@ -2174,7 +3178,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: the only screen hit was the broad “Land Use & Planning” agenda tag. The motion concerns protecting shelters and food banks from displacement and contains no environmental policy issue.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-05-28",
@@ -2200,7 +3212,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this zoning amendment permits 30 dwelling units at Deschâtelets Avenue. The motion text identifies no environmental protection, transit-oriented condition, or green-space decision.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-05-28",
@@ -2226,7 +3246,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion concerns whether evening and weekend parking in the ByWard Market remains free. Parking pricing can influence car access, but this vote was about downtown revitalization and does not establish a mode-shift or emissions effect.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-05-28",
@@ -2268,7 +3296,32 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "battery": [
+        "motion text",
+        "summary"
+      ],
+      "bess": [
+        "motion text"
+      ],
+      "energy": [
+        "motion text",
+        "summary"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "hydro": [
+        "motion text"
+      ],
+      "renewable": [
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion explicitly concerns a battery energy storage system and its municipal-support process. It is not proof of renewable generation or environmental benefit, and it does not itself approve the project.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-06-03",
@@ -2302,7 +3355,20 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "fossil fuel": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded from the substantive vote total: Sutcliffe voted on suspending committee procedure to consider a fossil-fuel-advertising motion. This division did not adopt or reject an advertising restriction.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-06-11",
@@ -2328,7 +3394,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bess": [
+        "agenda title"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This recorded division concerns the South March Battery Energy Storage System Municipal Support Resolution. The June 11 vote was FOR the motion recorded in the archive; it was not a vote approving the BESS project, and the May 28 action is a separate record.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-06-25",
@@ -2368,7 +3442,61 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environmental": [
+        "motion text"
+      ],
+      "green space": [
+        "summary"
+      ],
+      "land use": [
+        "agenda tags"
+      ],
+      "parkland": [
+        "motion text"
+      ],
+      "river": [
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This zoning amendment expressly includes parkland, open space, and environmental-protection dedications in a 660-unit development. The vote approves the zoning framework; it does not verify that those protections have been delivered.",
+    "environmental_review_status": "reviewed"
+  },
+  {
+    "date": "2025-07-23",
+    "meeting_id": "484a9627-108b-4c97-9e2a-70376d2d19c1",
+    "meeting_name": "City Council",
+    "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=484a9627-108b-4c97-9e2a-70376d2d19c1&Agenda=PostMinutes&lang=English",
+    "agenda_item_number": "17.1",
+    "agenda_item_title": "Transportation Master Plan – Part 2",
+    "motion_number": 6,
+    "source_motion_id": "39d47ed47da9821179d0cf1fc389d3ff",
+    "motion_text": "",
+    "motion_summary": "",
+    "motion_result": "",
+    "environment_terms": [
+      "transportation master plan"
+    ],
+    "environment_categories": [
+      {
+        "id": "transport_mobility",
+        "label": "Transportation & Mobility",
+        "matched_terms": [
+          "transportation master plan"
+        ]
+      }
+    ],
+    "environment_term_sources": {
+      "transportation master plan": [
+        "agenda title"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This recorded amendment is under Transportation Master Plan Part 2, a citywide transportation-planning item. The archive omits the amendment text, so the specific policy effect cannot be verified; do not read this vote as support for any particular climate or cycling measure.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-08-27",
@@ -2394,7 +3522,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this site-specific zoning amendment permits an eight-storey mixed-use building. The motion text identifies no environmental protection, parkland, or transit condition.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-09-10",
@@ -2420,7 +3556,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this zoning amendment permits housing at 200 Baribeau Street. Although a separate earlier record concerned brownfield grants at this address, this motion does not decide cleanup or environmental conditions.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-10-08",
@@ -2448,7 +3592,20 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "creek": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "environment": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion adopts an engineer’s report and by-law under Ontario’s Drainage Act for the McKinnons Creek Municipal Drain. This is directly about local water management; the vote does not establish a specific water-quality outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-10-08",
@@ -2474,7 +3631,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this vote concerns designation of a heritage building under the Ontario Heritage Act. The motion does not address environmental policy or building-energy performance.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-10-08",
@@ -2500,7 +3665,35 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "The item concerns introduction of the Alto high-speed rail network, a transport mode with a plausible environmental connection. The archived motion text is incomplete, so this vote cannot establish support for a particular route, investment, or emissions benefit.",
+    "environmental_review_status": "reviewed"
+  },
+  {
+    "date": "2025-10-22",
+    "meeting_id": "248d3b22-99c5-4868-9f4c-a6e488b9a262",
+    "meeting_name": "City Council",
+    "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=248d3b22-99c5-4868-9f4c-a6e488b9a262&Agenda=PostMinutes&lang=English",
+    "agenda_item_number": "13.2",
+    "agenda_item_title": "Landscaper Regulatory Review",
+    "motion_number": 1,
+    "source_motion_id": "c033921199cf0d65e6898ea0334a71b1",
+    "motion_text": "Committee Recommendation(s)\nThat Council approve amendments to the Licensing By-law (No. 2002-189, as amended) to establish regulations for the licensing of hardscaping contractors as described in this report and in the general form as set out in Document 1.",
+    "motion_summary": "Council is creating new rules to license and regulate hardscaping contractors — companies that build outdoor features like patios, walkways, and retaining walls.",
+    "motion_result": "",
+    "environment_terms": [],
+    "environment_categories": [],
+    "environment_term_sources": {},
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion licenses hardscaping contractors. Although paving can affect runoff, the recorded motion contains no permeability, drainage, or environmental requirement.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-11-12",
@@ -2534,7 +3727,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The refusal motion expressly cites preserving prime agricultural land while opposing a major expansion of heavy-vehicle and outdoor-storage permissions. The vote is about agricultural land-use protection and rural planning, not a measured ecological outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-11-21",
@@ -2566,7 +3770,24 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "garbage": [
+        "summary"
+      ],
+      "recycling": [
+        "summary"
+      ],
+      "waste": [
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This vote authorizes negotiations to acquire a site for Ottawa’s Capital Region Resource Recovery Centre. Waste-management infrastructure is environmentally relevant, but this acquisition vote does not choose incineration or another long-term waste technology.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-12-10",
@@ -2594,7 +3815,21 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "oc transpo": [
+        "motion text",
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This division concerns the Transit Committee’s 2026 operating and capital budget. Transit investment can support alternatives to car travel, but the motion does not identify a specific emissions or fleet-decarbonization measure.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-12-10",
@@ -2642,7 +3877,34 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "battery": [
+        "motion text",
+        "summary"
+      ],
+      "battery energy storage": [
+        "motion text"
+      ],
+      "bess": [
+        "motion text"
+      ],
+      "energy": [
+        "motion text"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "environmental": [
+        "motion text"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This amendment adds a holding provision requiring completed plans, including an environmental impact statement, before the Marchurst Road battery-storage zoning can take effect. Sutcliffe voted against this added condition; the separate zoning vote is listed separately.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2025-12-10",
@@ -2686,7 +3948,30 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "battery": [
+        "motion text",
+        "summary"
+      ],
+      "battery energy storage": [
+        "motion text",
+        "summary"
+      ],
+      "energy": [
+        "motion text",
+        "summary"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This is the separate zoning motion to permit a battery energy storage system at Marchurst Road. It is directly about grid-storage infrastructure; the recorded vote should not be conflated with the separate holding-condition amendment.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-01-14",
@@ -2714,7 +3999,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "waste": [
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This in-camera vote authorized negotiations to acquire a resource-recovery-centre site. It is relevant to municipal waste infrastructure, but the public summary does not disclose the full deliberation and the vote did not choose a waste-processing technology.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-01-28",
@@ -2740,7 +4036,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "intensification": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This zoning change permits a small increase in units on an existing low-rise lot. Incremental infill can support compact growth, but the motion contains no environmental standard or evidence of reduced sprawl.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-01-28",
@@ -2774,7 +4078,19 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ],
+      "parkland": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This zoning change keeps the city-owned 115 Spencer Street parkette designated as parkland. The connection is protection of public green space; the motion does not assess habitat or ecological quality.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-01-28",
@@ -2808,7 +4124,19 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ],
+      "transit": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This zoning amendment changes whether Somerset Street East is treated as a high-density transit corridor. Transit-oriented density can affect car dependence, but this vote does not assess emissions or service use.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-01-28",
@@ -2825,6 +4153,7 @@
     "environment_terms": [
       "environmental",
       "green space",
+      "kanata lakes golf",
       "land use"
     ],
     "environment_categories": [
@@ -2832,6 +4161,7 @@
         "id": "land_use_green_infrastructure",
         "label": "Land Use & Green Infrastructure",
         "matched_terms": [
+          "kanata lakes golf",
           "land use"
         ]
       },
@@ -2844,7 +4174,26 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environmental": [
+        "motion text"
+      ],
+      "green space": [
+        "motion text"
+      ],
+      "kanata lakes golf": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion states that Kanata Lakes golf-course lands function as significant green space and addresses the planning framework for retaining open space. It clarifies planning discretion; it does not itself guarantee a conservation outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-02-25",
@@ -2890,7 +4239,30 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "motion text"
+      ],
+      "climate": [
+        "motion text"
+      ],
+      "environment": [
+        "motion text"
+      ],
+      "oc transpo": [
+        "motion text",
+        "summary"
+      ],
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion concerns transit special constables’ enforcement powers under a provincial public-safety law. The transit setting is incidental; the vote is not about transit service or environmental policy.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-02-25",
@@ -2907,6 +4279,7 @@
     "environment_terms": [
       "drainage",
       "environmental",
+      "kanata lakes golf",
       "land use"
     ],
     "environment_categories": [
@@ -2915,6 +4288,7 @@
         "label": "Land Use & Green Infrastructure",
         "matched_terms": [
           "drainage",
+          "kanata lakes golf",
           "land use"
         ]
       },
@@ -2926,7 +4300,60 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "drainage": [
+        "motion text"
+      ],
+      "environmental": [
+        "motion text"
+      ],
+      "kanata lakes golf": [
+        "agenda title",
+        "summary"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion requires public access to reports, studies, and updates about the proposed Kanata Lakes golf-course development. It is relevant to environmental scrutiny of a major green-space proposal, but it creates transparency measures rather than an environmental standard.",
+    "environmental_review_status": "reviewed"
+  },
+  {
+    "date": "2026-02-25",
+    "meeting_id": "d81e8843-78b0-45b1-9ccd-fcc20e8b2526",
+    "meeting_name": "City Council",
+    "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=d81e8843-78b0-45b1-9ccd-fcc20e8b2526&Agenda=PostMinutes&lang=English",
+    "agenda_item_number": "24.2",
+    "agenda_item_title": "Kanata Lakes Golf & Country Club",
+    "motion_number": 2,
+    "source_motion_id": "a551bd52f81fa96a5ea3ced0893523ac",
+    "motion_text": "BE IT FURTHER RESOLVED that staff ensure that there is an independent technical and/or legal third-party review of every substantive report or work plan submitted by the developer to the City, in addition to staff review, with those results to be publicly available on the project page; and",
+    "motion_summary": "Council is requiring independent expert review of all major reports and work plans for the Kanata Lakes Golf & Country Club development, with results made public, to ensure transparency.",
+    "motion_result": "",
+    "environment_terms": [
+      "kanata lakes golf"
+    ],
+    "environment_categories": [
+      {
+        "id": "land_use_green_infrastructure",
+        "label": "Land Use & Green Infrastructure",
+        "matched_terms": [
+          "kanata lakes golf"
+        ]
+      }
+    ],
+    "environment_term_sources": {
+      "kanata lakes golf": [
+        "agenda title",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion requires independent review of reports and work plans for the Kanata Lakes golf-course development. It is relevant to scrutiny of a major green-space proposal, but it does not specify environmental review criteria or decide land protection.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-04-08",
@@ -2954,7 +4381,20 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "summary"
+      ],
+      "transit": [
+        "agenda title",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion asks for a review of how Ottawa funds rural transit service. Public transit can reduce reliance on private vehicles, but the vote is a review direction and does not specify an emissions outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-04-08",
@@ -2982,7 +4422,21 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "summary"
+      ],
+      "transit": [
+        "agenda title",
+        "motion text",
+        "summary",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion asks staff to study whether private bus operators could supplement rural transit. The environmental connection is the potential transit alternative to car trips; the vote authorizes study, not service or emissions reductions.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-04-08",
@@ -3010,7 +4464,20 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "summary"
+      ],
+      "transit": [
+        "agenda title",
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion asks for a review of how Ottawa funds rural transit service. Public transit can reduce reliance on private vehicles, but the vote is a review direction and does not specify an emissions outcome.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-04-08",
@@ -3036,7 +4503,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this inclusionary-zoning motion sets affordable-housing requirements. The Land Use & Planning tag is broad; the motion does not address environmental performance, transit, or conservation.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-04-08",
@@ -3051,18 +4526,33 @@
     "motion_summary": "Council is deciding which streets in Manor Park will get new sidewalks during the upcoming road and sewer work on Arundel Avenue, Kilbarry Crescent, Braemar Street, Finter Street, Farnham Crescent, and Jeffrey Avenue. The city wants to prioritize which sidewalks make the most sense based on how they connect to schools, transit, and shops.",
     "motion_result": "",
     "environment_terms": [
-      "transit"
+      "transit",
+      "transportation master plan"
     ],
     "environment_categories": [
       {
         "id": "transport_mobility",
         "label": "Transportation & Mobility",
         "matched_terms": [
-          "transit"
+          "transit",
+          "transportation master plan"
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "motion text",
+        "summary",
+        "agenda tags"
+      ],
+      "transportation master plan": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion selects sidewalk segments as part of an integrated road, water, and sewer renewal project. Sidewalk connectivity supports walking, but the decision is not a climate measure and does not establish a travel-mode change.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-05-13",
@@ -3088,7 +4578,16 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "parkland": [
+        "agenda title",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This vote reviews how the City collects and uses parkland fees. Those funds support public green space, but the audit motion is about financial controls and does not designate or acquire a particular park.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-05-13",
@@ -3116,7 +4615,54 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "trees": [
+        "agenda title",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion establishes a process for removing city-owned trees. Trees and canopy are direct environmental subjects; this vote concerns removal rules and is not a vote on the one-million-tree planting promise.",
+    "environmental_review_status": "reviewed"
+  },
+  {
+    "date": "2026-05-13",
+    "meeting_id": "d8acd71c-c7d3-4d86-ac6d-635ee016d435",
+    "meeting_name": "City Council",
+    "source_url": "https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=d8acd71c-c7d3-4d86-ac6d-635ee016d435&Agenda=PostMinutes&lang=English",
+    "agenda_item_number": "17.3",
+    "agenda_item_title": "Motion – Councillor L. Johnson – Cityview Ditch Rehabilitation Project Area",
+    "motion_number": 1,
+    "source_motion_id": "968bb59f2c40edcbe96d815f7d5a1756",
+    "motion_text": "Committee Recommendation(s)\nThat Council direct staff to investigate financial opportunities from the Government of Canada and the Province of Ontario to subsize the costs to install sewers in the Cityview Ditch Rehabilitation project area.",
+    "motion_summary": "Council will direct staff to search for federal and provincial funding to help pay for new sewers in the Cityview Ditch area.",
+    "motion_result": "",
+    "environment_terms": [
+      "ditch rehabilitation"
+    ],
+    "environment_categories": [
+      {
+        "id": "land_use_green_infrastructure",
+        "label": "Land Use & Green Infrastructure",
+        "matched_terms": [
+          "ditch rehabilitation"
+        ]
+      }
+    ],
+    "environment_term_sources": {
+      "ditch rehabilitation": [
+        "agenda title",
+        "motion text"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion seeks funding options for sewer installation in the Cityview Ditch area. The archived text does not identify a water-quality, watershed, or drainage-protection objective.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-05-27",
@@ -3146,7 +4692,23 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "boundary expansion": [
+        "agenda title"
+      ],
+      "land use": [
+        "agenda tags"
+      ],
+      "urban boundary": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This motion refuses a request to expand Ottawa’s urban boundary. The environmental connection is limiting outward urban expansion and associated land consumption; it is not the separate Tewin proposal.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-06-10",
@@ -3196,7 +4758,39 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "bus": [
+        "motion text",
+        "summary"
+      ],
+      "buses": [
+        "motion text",
+        "summary"
+      ],
+      "emission": [
+        "motion text",
+        "summary"
+      ],
+      "environment": [
+        "agenda tags"
+      ],
+      "lrt": [
+        "motion text",
+        "summary"
+      ],
+      "oc transpo": [
+        "motion text"
+      ],
+      "transit": [
+        "agenda title",
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion addresses transit reliability and service enhancements after LRT capacity problems. Reliable transit can support lower-car travel, but the vote does not itself set an emissions target or establish a fleet change.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-07-15",
@@ -3222,7 +4816,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this is a site-specific zoning amendment for 912 David Manchester Road. The motion text does not identify a conservation, environmental-protection, or sustainable-transport issue.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-07-15",
@@ -3248,7 +4850,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this omnibus motion updates zoning provisions. The archived motion does not identify which change Sutcliffe’s vote concerned or any specific environmental protection, so a generic zoning match is insufficient.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-07-15",
@@ -3265,6 +4875,7 @@
     "environment_terms": [
       "environment",
       "greenspace",
+      "kanata lakes golf",
       "parkland",
       "urban boundary"
     ],
@@ -3273,6 +4884,7 @@
         "id": "land_use_green_infrastructure",
         "label": "Land Use & Green Infrastructure",
         "matched_terms": [
+          "kanata lakes golf",
           "urban boundary"
         ]
       },
@@ -3286,7 +4898,29 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "environment": [
+        "agenda tags"
+      ],
+      "greenspace": [
+        "agenda title",
+        "motion text",
+        "summary"
+      ],
+      "kanata lakes golf": [
+        "motion text"
+      ],
+      "parkland": [
+        "motion text"
+      ],
+      "urban boundary": [
+        "motion text"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "The motion seeks to preserve roughly 175 acres of Kanata golf lands as green space and a community park. It directly concerns land conservation and parkland; legal implementation remains a separate question.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-09-09",
@@ -3312,7 +4946,16 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "brownfield": [
+        "agenda title",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "direct",
+    "environmental_screen_explanation": "This motion applies for a brownfield grant to remediate and redevelop 349 Danforth Avenue. The City minutes confirm the item carried but have no comparable member-level roll call, so the individual vote has not been independently confirmed.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-09-09",
@@ -3338,7 +4981,16 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "transit": [
+        "motion text",
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion asks the federal government to engage on the Eastern Bridge Project. The recorded motion is a transport-infrastructure request, but the saved record identifies no environmental assessment, sustainable mode, or mitigation decision.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-10-08",
@@ -3364,7 +5016,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this is a site-specific zoning change at 342 Roosevelt Avenue. The broad Land Use & Planning tag is not evidence of an environmental issue, and the motion identifies no relevant environmental condition.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-11-12",
@@ -3390,7 +5050,15 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this part-lot-control motion changes how a property can be divided. The saved motion text identifies no environmental, conservation, or sustainable-transport decision.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-11-12",
@@ -3424,7 +5092,18 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "creek": [
+        "summary"
+      ],
+      "land use": [
+        "agenda tags"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this is a general future-neighbourhood planning framework in Riverside South–Findlay Creek. “Creek” is part of the place name; the saved motion contains no waterway protection or environmental condition.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-11-12",
@@ -3458,7 +5137,39 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "land use": [
+        "agenda tags"
+      ],
+      "parkland": [
+        "motion text",
+        "summary"
+      ]
+    },
+    "environmental_included": true,
+    "environmental_relevance": "indirect",
+    "environmental_screen_explanation": "This motion waives a procedural requirement for a parkland cash-in-lieu decision. It is relevant to how development contributes to public green space, but it does not itself protect or create a park.",
+    "environmental_review_status": "reviewed"
+  },
+  {
+    "date": "2026-11-25",
+    "meeting_id": "cdc224b8-65f1-4452-8692-c143c6dcee00",
+    "meeting_name": "City Council",
+    "source_url": "https://pub-ottawa.escribemeetings.com//Meeting.aspx?Id=cdc224b8-65f1-4452-8692-c143c6dcee00&Agenda=PostMinutes&lang=English",
+    "agenda_item_number": "12.1",
+    "agenda_item_title": "Advocating for eliminating twice yearly time changes",
+    "motion_number": 1,
+    "source_motion_id": "a977540fb3557e7165efcb6c2d6cb9a3",
+    "motion_text": "WHEREAS, in 2026, the provincial governments of British Columbia, Alberta and Manitoba as well as the territorial government of the Northwest Territories have all discontinued or are in the process of discontinuing the practice of switching between daylight and standard time; and,\nWHEREAS the government of Saskatchewan in 1966 and the government of the Yukon in 2020 have implemented similar changes; and\nWHEREAS the newly formed provincial government of Québec has also recently announced its intent to discontinue the practice of switching between daylight and standard time in that province; and,\nWHEREAS, if the province of Québec implements this change, there are concerns of significant Impacts to residents of the National Capital Region, many of whom regularly cross the provincial boarder between Ontario and Québec, if changes are implemented on the Gatineau side but not the Ottawa side; and,\nWHEREAS in, light of Manitoba’s recent decision to switch to permanent Daylight Savings Time (DST), the government of Ontario announced on October 13, 2026, that it intends to make daylight saving time permanent in Kenora and the northwestern regions of Ontario that have historically been aligned with neighbouring Manitoba;\nTHEREFORE BE IT RESOLVED that Council write to the government of Ontario and to local MPPs to encourage them to support the elimination of twice-yearly time changes throughout Ontario, so that the whole province is consistent and aligned with the neighbouring provinces of Manitoba and Québec.",
+    "motion_summary": "Asks the provincial government to end the twice-yearly clock change so Ottawa stays on one time all year, pointing out that several western provinces are dropping it and Quebec may follow. Council wants to avoid a situation where Ottawa and Gatineau are on different times, which would affect people who cross the border daily.",
+    "motion_result": "",
+    "environment_terms": [],
+    "environment_categories": [],
+    "environment_term_sources": {},
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this motion asks Ontario to end twice-yearly clock changes to avoid time-zone disruption. Its text does not make an energy-saving or environmental argument.",
+    "environmental_review_status": "reviewed"
   },
   {
     "date": "2026-11-25",
@@ -3484,6 +5195,14 @@
         ]
       }
     ],
-    "environmental_review_status": "keyword_candidate_unreviewed"
+    "environment_term_sources": {
+      "oc transpo": [
+        "motion text"
+      ]
+    },
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this Council Governance Review motion concerns the City’s housing corporation and governance structure. OC Transpo appears as an unrelated tag; no environmental decision is made.",
+    "environmental_review_status": "reviewed"
   }
 ]

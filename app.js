@@ -2,6 +2,7 @@ const PAGE_SIZE = 16;
 const MAYOR = "M. Sutcliffe";
 const state = {
   motions: [],
+  excludedMotions: [],
   campaigns: [],
   category: "all",
   year: "all",
@@ -57,7 +58,7 @@ async function loadData() {
     if (!rowsByMotion.has(key)) rowsByMotion.set(key, []);
     rowsByMotion.get(key).push(row);
   });
-  state.motions = candidates.map((candidate) => {
+  const reviewedVotes = candidates.map((candidate) => {
     const votes = rowsByMotion.get(motionKey(candidate)) || [];
     const mayorVote = votes.find((vote) => (
       vote.member_role === "Mayor" && vote.member_name === MAYOR
@@ -74,6 +75,11 @@ async function loadData() {
       motion_text: mayorVote.motion_text || candidate.motion_text || "",
     };
   }).filter(Boolean).sort(compareMotions);
+  if (reviewedVotes.some((motion) => motion.environmental_review_status !== "reviewed")) {
+    throw new Error("At least one environmental-screen candidate has not been reviewed.");
+  }
+  state.motions = reviewedVotes.filter((motion) => motion.environmental_included);
+  state.excludedMotions = reviewedVotes.filter((motion) => !motion.environmental_included);
   state.campaigns = campaigns;
   for (const campaign of campaigns) {
     if (!campaign.id || !campaign.topic || !campaign.campaign_statement
@@ -103,6 +109,7 @@ async function loadData() {
   const lastMayorVote = state.motions[state.motions.length - 1]?.date || summary.end_date || "Unknown";
   $("#coverageRange").textContent = `${firstMayorVote} — ${lastMayorVote}`;
 
+  renderReviewExclusions();
   renderCampaigns();
   bindControls();
   render();
@@ -293,6 +300,13 @@ function renderMotion(motion) {
     : motion.source_url
       ? `<a class="source-link" href="${escapeAttribute(motion.source_url)}" target="_blank" rel="noopener">Official meeting record ↗</a>`
       : "";
+  const relevanceLabel = motion.environmental_relevance === "direct"
+    ? "Reviewed · direct connection"
+    : motion.environmental_relevance === "indirect"
+      ? "Reviewed · indirect connection"
+      : "Keyword match · not individually reviewed";
+  const explanation = motion.environmental_screen_explanation
+    || "This record matched the environmental keyword screen. The match needs review before drawing a conclusion about its environmental relevance.";
   return `<article class="motion-card" id="${escapeAttribute(motion.domId)}">
     <div class="motion-date">${escapeHtml(date)}${item ? `<span>${escapeHtml(item)}</span>` : ""}</div>
     <div class="motion-content">
@@ -300,11 +314,25 @@ function renderMotion(motion) {
       <span class="motion-source-label">HowTheyVoted.ca vote summary</span>
       <h3>${escapeHtml(title)}</h3>
       ${agendaTitle}
+      <p class="classification-explanation"><strong>${relevanceLabel}:</strong> ${escapeHtml(explanation)}</p>
       <p class="meeting-name">${escapeHtml(motion.meeting_name || "Ottawa City Council")}</p>
       ${motionText}
     </div>
     <div class="vote-result ${voteClass}"><span>${escapeHtml(voteLabel)}</span><small>the motion</small></div>
   </article>`;
+}
+
+function renderReviewExclusions() {
+  const exclusions = [...state.excludedMotions].sort(compareMotions);
+  $("#reviewExclusionSummary").textContent =
+    `${formatNumber(exclusions.length)} candidate records excluded after review`;
+  $("#reviewExclusionsList").innerHTML = exclusions.map((motion) => {
+    const title = motion.motion_summary || motion.agenda_item_title || "Motion title unavailable";
+    const sourceLink = motion.source_url
+      ? ` <a href="${escapeAttribute(motion.source_url)}" target="_blank" rel="noopener">Official meeting record ↗</a>`
+      : "";
+    return `<p><strong>${escapeHtml(formatDate(motion.date))} · ${escapeHtml(title)}:</strong> ${escapeHtml(motion.environmental_screen_explanation)}${sourceLink}</p>`;
+  }).join("");
 }
 
 function escapeHtml(value) {

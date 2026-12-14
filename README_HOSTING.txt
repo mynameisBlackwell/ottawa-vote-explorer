@@ -15,10 +15,11 @@ To publish it:
    is accessible to its intended readers.
 
 The package contains only the web app, its required static data, the ArcGIS
-upload kit, and this note. Its vote data is limited to Sutcliffe's records
-matching the current environmental keyword screen. Those matches are
-unreviewed candidates, not a complete list of all votes or a verified inventory
-of environmental votes.
+upload kit, and this note. Its vote data includes the reviewed environmental
+candidates, both retained and excluded, with a record-level explanation.
+The review covered all recorded Sutcliffe roll-call rows in the saved archive;
+it is not a review of every Council agenda item or a verified inventory of
+every environmental effect.
 
 No separate runtime or server is included. This site uses HTML, CSS, and
 JavaScript and runs in a browser when served over HTTPS. ArcGIS Arcade is for
