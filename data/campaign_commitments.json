@@ -458,6 +458,32 @@
         ]
       },
       {
+        "claim": "Publish regular city greenhouse-gas emissions reports",
+        "status": "unknown",
+        "status_label": "No current delivery evidence found",
+        "as_of": "Reviewed sources · 2026-12-14",
+        "detail": "The 2022 campaign platform made a public emissions-reporting commitment. The sources reviewed for this update did not establish the reporting schedule, latest published inventory, or whether the commitment was completed; unknown is not evidence that no reporting occurred.",
+        "sources": [
+          {
+            "label": "2022 Sutcliffe campaign environment plan (archived)",
+            "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+          }
+        ]
+      },
+      {
+        "claim": "Prepare a city disaster-recovery plan for climate-related events",
+        "status": "unknown",
+        "status_label": "No current delivery evidence found",
+        "as_of": "Reviewed sources · 2026-12-14",
+        "detail": "The 2022 campaign platform promised disaster-recovery planning. The sources reviewed for this update did not establish the plan's current status or whether it meets that commitment; unknown is not evidence that no work occurred.",
+        "sources": [
+          {
+            "label": "2022 Sutcliffe campaign environment plan (archived)",
+            "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+          }
+        ]
+      },
+      {
         "claim": "Apply a climate lens to $500M of resilient infrastructure and install generator transfer switches",
         "status": "not_assessed",
         "status_label": "2026 promise; delivery not yet assessed",
@@ -480,6 +506,23 @@
         "status_label": "2026 program pledges · delivery not assessed",
         "as_of": "Campaign platform · checked 2026-12-14",
         "detail": "The platform proposes lower minimum loans and interest rates for energy retrofits, and expanded support for measures such as sump pumps, wells, ditches, and septic systems. A revised program offer is not evidence that funding has been launched or reached residents.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Work with insurers so resilience upgrades can reduce premiums in flood-prone neighbourhoods",
+        "status": "not_assessed",
+        "status_label": "2026 resilience pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The campaign proposes prioritizing flood-prone neighbourhoods and working with insurers so infrastructure upgrades can translate into lower premiums. The reviewed sources do not establish an agreement, completed upgrades, or premium changes.",
         "sources": [
           {
             "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
