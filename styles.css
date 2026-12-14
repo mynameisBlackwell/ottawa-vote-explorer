@@ -131,7 +131,9 @@ main { width: min(1080px, calc(100% - 64px)); margin: 0 auto; }
 .methodology > summary { color: #355347; cursor: pointer; font-size: 12px; font-weight: 800; }
 .methodology-copy { padding-top: 10px; }
 .methodology-copy p { margin: 10px 0; color: #52635b; font-size: 12px; line-height: 1.65; }
-.campaign-method { margin: 18px 0 0; color: #6d7a72; font-size: 11px; line-height: 1.65; }
+.campaign-coverage { margin: 18px 0 0; padding: 14px 16px; border-left: 3px solid #9b8354; background: #eeefe9; color: #4d5b54; font-size: 12px; line-height: 1.65; }
+.campaign-coverage strong { color: #34443b; }
+.campaign-method { margin: 13px 0 0; color: #6d7a72; font-size: 11px; line-height: 1.65; }
 .record { padding: 48px 0 56px; border-top: 1px solid var(--line); scroll-margin-top: 20px; }
 .record-heading { display: flex; align-items: end; justify-content: space-between; gap: 20px; margin-bottom: 24px; }
 .dark-eyebrow { color: #688178; }
