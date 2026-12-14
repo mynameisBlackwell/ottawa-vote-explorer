@@ -238,7 +238,7 @@
         "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
       }
     ],
-    "tracker_statement": "Ottawa Accountability's building-upgrade card (last updated 2024-11-20) says the retrofit program had started and major-facility energy audits were complete; it gives no spending total against the $100M pledge. Separately, Ecology Ottawa's scan says Sutcliffe had not signed the CAFES / Environmental Defence Renewables-Ready Pledge by 2026-10-20. That sign-on test is not a score of all his energy policies.",
+    "tracker_statement": "Ottawa Accountability's building-upgrade card (last updated 2024-11-20) says the retrofit program had started and major-facility energy audits were complete; it gives no spending total against the $100M pledge. Separately, Ecology Ottawa's scan says Sutcliffe had not signed the CAFES / Environmental Defence Renewables-Ready Pledge by 2026-10-20. That sign-on test is not a score of all his energy policies. The linked BESS votes are prior project-specific records, not proof that the new-term promise to streamline renewable-storage approvals has been implemented. In particular, the May 28 and June 11, 2025 records appear to point in different directions on South March BESS; they are shown separately because this review has not reconciled their procedural relationship.",
     "tracker_sources": [
       {
         "label": "CAFES Ottawa / Environmental Defence pledge and signer list",
@@ -362,6 +362,11 @@
       {
         "source_motion_id": "942f7cd7fcc842fc1cf3f7f66dee973c",
         "context": "Against a zoning amendment for a different battery-storage proposal on farmland at Marchurst Road; the motion cited outstanding concerns and followed a committee refusal.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "b4fdef84a6fa9505b8588a154e21fa1c",
+        "context": "June 11, 2025: Sutcliffe voted FOR a recorded division on the South March BESS item (20–3; matched to City minutes). The committee recommendation in that item was to deny the Municipal Support Resolution and, if the project proceeded, ask the proponent to negotiate a community-benefit agreement. This is not a vote approving the project. It appears to differ from the May 28 support-resolution vote shown above; the procedural relationship has not been reconciled, so do not read either vote alone as a complete account.",
         "minutes_status": "matched"
       }
     ]
@@ -575,7 +580,7 @@
         "url": "https://drive.google.com/file/d/1yWv-CgNWVz4uwtwx_uoi6rdSxq9rsNma/view?usp=sharing"
       }
     ],
-    "tracker_statement": "Ecology Ottawa's scan (published material through 2026-10-20) and The Fulcrum report the competing growth claims. No linked roll-call record establishes Sutcliffe's personal vote on the Tewin-related Council action, so this comparison does not infer one. The Flewellyn/Shea boundary vote is a separate decision and its City-minutes audit has no member-level roll call.",
+    "tracker_statement": "Ecology Ottawa's scan (published material through 2026-10-20) and The Fulcrum report the competing growth claims. No linked roll-call record establishes Sutcliffe's personal vote on the Tewin-related Council action, so this comparison does not infer one. The Flewellyn/Shea boundary vote is a separate decision and its City-minutes audit has no member-level roll call. Brownfield motions below are included because the records explicitly concern contaminated-site remediation; they are environmental-adjacent development and grant decisions, not direct pledges in the reviewed campaign plans, and the vote direction alone does not establish an environmental outcome.",
     "tracker_sources": [
       {
         "label": "Ecology Ottawa 2026 mayoral environment scan",
@@ -647,6 +652,36 @@
       {
         "source_motion_id": "e46ec15cff53d7e0fcb683e2ddd8176d",
         "context": "For refusing a separate urban-boundary expansion request at Flewellyn and Shea roads. It was not the Tewin decision; the official minutes have no comparable member-level roll call.",
+        "minutes_status": "not_comparable"
+      },
+      {
+        "source_motion_id": "9413216da282f2aab3494f482e2be91e",
+        "context": "Against a motion to let two pre-suspension Brownfield grant applications proceed for contaminated-soil clean-up and redevelopment at 200 Baribeau Street and 70 Nicholas Street. The division matched City minutes (18–7). This is a remediation-related development vote, not a direct campaign pledge.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "7cdfd8acb6272d952ae00cb383d4616d",
+        "context": "Against a motion concerning seven outstanding Brownfield Redevelopment grants. The City-minutes audit matched the division; this development-finance decision is included for its contaminated-site remediation context, not as a campaign-promise score.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "20aacb6ce4329d4ae9311ead77d30f7d",
+        "context": "For a direction to restructure Brownfield Redevelopment eligibility around the new Affordable Housing Community Improvement Plan and return with by-law changes. The City-minutes audit matched the division; the motion combines remediation funding with housing-policy conditions and is not a direct environmental pledge.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "d0d72f761df2b9fe312bbbfa8b9589c6",
+        "context": "Against a motion about revising the Brownfield grant program and remediation-funding rules. The City-minutes audit matched the division; the motion concerns both contaminated-site clean-up and the public cost of redevelopment.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "e2d6ecdb731f4668d9ad2cf4a4e5c808",
+        "context": "Against a motion to cap cumulative Community Improvement Plan grants at the lesser of $5 million or 50% of eligible costs, including Brownfield projects. The City-minutes audit matched the division; this is a mixed economic-development and remediation-funding decision, not a direct campaign pledge.",
+        "minutes_status": "matched"
+      },
+      {
+        "source_motion_id": "c0c0f332aa81ebddfffac799194dab85",
+        "context": "HowTheyVoted records Sutcliffe voting FOR a Brownfield grant application to clean up and redevelop 349 Danforth Avenue. The City minutes show the item carried but contain no comparable member-level roll call, so this individual vote could not be independently confirmed. It is not a direct campaign pledge.",
         "minutes_status": "not_comparable"
       }
     ]
