@@ -92,6 +92,17 @@ main { width: min(1160px, calc(100% - 64px)); margin: 0 auto; }
 .tracker-status { margin: 0 0 20px; padding: 14px 17px; border-left: 3px solid #82a65b; border-radius: 0 9px 9px 0; background: #eef4e9; color: #4a5e50; font-size: 12px; line-height: 1.65; }
 .tracker-status a { color: #315a46; font-weight: 700; text-decoration: none; }
 .tracker-status a:hover { text-decoration: underline; }
+.tracker-crossref { margin: 0 0 22px; padding: 21px 22px; border: 1px solid var(--line); border-radius: 12px; background: #fff; }
+.tracker-crossref > h3 { margin: 4px 0 0; color: var(--ink); font-size: 21px; letter-spacing: -.03em; }
+.tracker-crossref-intro { max-width: 760px; margin: 7px 0 16px; color: #5a6c61; font-size: 12px; line-height: 1.6; }
+.tracker-reference-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.tracker-reference { min-width: 0; padding: 14px 15px; border: 1px solid #e7ece5; border-radius: 9px; background: #fbfcf9; }
+.tracker-reference h4 { margin: 0 0 7px; color: #355347; font-size: 12px; }
+.tracker-reference h4 a { text-decoration: none; }
+.tracker-reference h4 a:hover { text-decoration: underline; }
+.tracker-reference p { margin: 5px 0 0; color: #5c6b62; font-size: 11px; line-height: 1.55; }
+.tracker-reference p strong { color: #40594a; }
+.tracker-crossref-note { margin: 14px 0 0; padding-top: 12px; border-top: 1px solid var(--line); color: #596a60; font-size: 11px; line-height: 1.6; }
 .arcgis-download-card { display: grid; grid-template-columns: minmax(0, 1fr) minmax(245px, .75fr); gap: 18px 30px; margin: 0 0 22px; padding: 23px 26px; border: 1px solid #dce6d8; border-radius: 13px; background: linear-gradient(120deg, #fff 0%, #f3f7ef 100%); box-shadow: 0 8px 24px rgba(27,54,41,.04); }
 .arcgis-download-copy .eyebrow { margin-bottom: 5px; }
 .arcgis-download-copy h3 { margin: 0; color: var(--ink); font-size: 21px; letter-spacing: -.03em; line-height: 1.25; }
@@ -208,6 +219,11 @@ main { width: min(1160px, calc(100% - 64px)); margin: 0 auto; }
   .evidence-cell h4 { margin-bottom: 10px; }
   .evidence-cell > p, .evidence-vote > p { font-size: 12px; }
   .tracker-status { margin-bottom: 17px; padding: 12px 13px; font-size: 11px; }
+  .tracker-crossref { margin-bottom: 18px; padding: 17px; }
+  .tracker-crossref > h3 { font-size: 19px; }
+  .tracker-reference-grid { grid-template-columns: 1fr; gap: 8px; }
+  .tracker-reference { padding: 12px; }
+  .tracker-reference p, .tracker-crossref-note { font-size: 10px; }
   .arcgis-download-card { gap: 15px; margin-bottom: 18px; padding: 18px; }
   .arcgis-download-copy h3 { font-size: 19px; }
   .arcgis-download-copy > p:last-child { font-size: 12px; }

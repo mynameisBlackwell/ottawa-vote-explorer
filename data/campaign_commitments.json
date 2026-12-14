@@ -153,6 +153,57 @@
             "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
           }
         ]
+      },
+      {
+        "claim": "Invest more than $1.3B in bus rapid transit and continuous bus lanes",
+        "status": "not_assessed",
+        "status_label": "2026 transport pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The 2026 platform proposes major bus rapid transit and continuous bus-lane investment. This can support lower-emission travel, but the campaign figure is not a delivered-spending total and this review has not verified post-election funding, construction, or mode-shift results.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Start LRT Phase 3 to Kanata, Stittsville, and Barrhaven",
+        "status": "not_assessed",
+        "status_label": "2026 transport pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "This transit expansion is included as an environmental co-benefit because it can change travel choices; the campaign proposal alone does not establish a funded project, construction start, or emissions reduction.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Reduce the monthly adult transit pass to $95",
+        "status": "not_assessed",
+        "status_label": "Transport-access co-benefit · not an emissions target",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "This is an affordability and transit-access promise, included because more accessible transit may support mode shift. The reviewed sources do not measure whether it changes car use or emissions.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
       }
     ],
     "votes": [
@@ -247,6 +298,57 @@
           {
             "label": "CBC · review of 2022 promises",
             "url": "https://www.cbc.ca/news/canada/ottawa/mark-sutcliffe-promises-four-years-ago-9.7302198"
+          }
+        ]
+      },
+      {
+        "claim": "Create a $400M, 10-year plan to retrofit, upgrade, or replace City facilities",
+        "status": "not_assessed",
+        "status_label": "2026 capital pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "This is a new-term, multi-year plan, distinct from the 2022 promise to spend an additional $100M on city-building energy upgrades. The campaign proposal is not evidence that the full amount has been budgeted or spent.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Develop a district-heating strategy with Hydro Ottawa",
+        "status": "not_assessed",
+        "status_label": "2026 planning pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The platform proposes co-developing a district-heating strategy for new communities. A strategy is a planning deliverable; it is not itself proof that a system has been built or emissions reduced.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Make renewable generation and storage easier on designated energy lands, and explore solar on new housing",
+        "status": "not_assessed",
+        "status_label": "2026 policy proposals · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The platform proposes coordinating zoning, approvals, consultation, and procurement for renewable projects, and exploring solar on new housing developments. These are policy and project-development steps, not completed generation capacity.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
           }
         ]
       }
@@ -359,12 +461,50 @@
         "claim": "Apply a climate lens to $500M of resilient infrastructure and install generator transfer switches",
         "status": "not_assessed",
         "status_label": "2026 promise; delivery not yet assessed",
-        "as_of": "2026 platform · term began 2026-11-15",
-        "detail": "These are new-term commitments. The earlier campaign's reported generator work is a different promise and does not prove that the new transfer-switch pledge has been delivered.",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The platform proposes applying a climate lens to $500M in infrastructure over four years and investing $500,000 in generator transfer switches so at least one community facility per ward can serve as a refuge. These are new-term commitments; the earlier campaign's reported generator work is a different promise and does not prove delivery of the new transfer-switch pledge.",
         "sources": [
           {
             "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
             "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Reform Better Homes Ottawa and expand loans and grants for home climate adaptation",
+        "status": "not_assessed",
+        "status_label": "2026 program pledges · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The platform proposes lower minimum loans and interest rates for energy retrofits, and expanded support for measures such as sump pumps, wells, ditches, and septic systems. A revised program offer is not evidence that funding has been launched or reached residents.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Create neighbourhood climate-resilience grants and pilot cool pavement",
+        "status": "not_assessed",
+        "status_label": "2026 pilots and grants · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The platform proposes community-led resilience grants and a cool-pavement pilot in a high-heat, low-tree-cover neighbourhood. This review found no post-election launch, selected-project list, or measured result; the pledge remains unassessed.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
           }
         ]
       }
@@ -412,12 +552,50 @@
         "claim": "Protect Poet's Path, farmland, wetlands, and natural-heritage areas; double acquisition investment",
         "status": "not_assessed",
         "status_label": "New-term pledge · no delivery assessment",
-        "as_of": "Research checked · 2026-12-10",
-        "detail": "The 2026 platform is forward-looking. This review found no post-term implementation update; treat the pledge as not assessed, not as evidence that no work has begun. The separate Flewellyn/Shea boundary vote is not a proxy for delivery of these commitments.",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The platform proposes stronger Official Plan protections for Poet's Path, farmland, wetlands, and natural-heritage areas; a review of wetland designations with community partners; and doubling investment to acquire and protect natural-heritage lands. This review found no post-election implementation update; treat it as not assessed, not as evidence that no work has begun. The separate Flewellyn/Shea boundary vote is not a proxy for delivery of these commitments.",
         "sources": [
           {
             "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
             "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Improve planting-site selection, pilot a mature-tree rebate, and adjust development fees to retain trees",
+        "status": "not_assessed",
+        "status_label": "2026 tree proposals · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The 2026 platform proposes coordinating community groups, Forestry staff, and AI to identify public planting sites; piloting a property-tax rebate for mature trees on private land; and changing parkland dedication or cash-in-lieu fees when developers preserve trees or natural features. CAFES flags an unresolved interaction with the Tree Protection By-law. These proposals do not replace the unmet 2022 one-million-tree target.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
+          }
+        ]
+      },
+      {
+        "claim": "Review wetland designations with community partners",
+        "status": "not_assessed",
+        "status_label": "2026 planning pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The campaign proposes reviewing wetland designations to identify opportunities for stronger protection. The reviewed material does not show that the review has started or resulted in new designations.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
           }
         ]
       }
@@ -517,6 +695,23 @@
           {
             "label": "2022 Sutcliffe campaign environment plan (archived)",
             "url": "https://web.archive.org/web/20221019174852/https://marksutcliffe.ca/environment"
+          }
+        ]
+      },
+      {
+        "claim": "Bulk-buy discounted composters and collect compost for community gardens",
+        "status": "not_assessed",
+        "status_label": "2026 waste pledge · delivery not assessed",
+        "as_of": "Campaign platform · checked 2026-12-14",
+        "detail": "The 2026 platform proposes discounted composters for residents, businesses, and building owners, then collecting the resulting soil for community gardens. This is separate from the 2022 waste-to-energy commitment; the reviewed sources do not establish that the program has launched.",
+        "sources": [
+          {
+            "label": "2026 Sutcliffe campaign environment plan (archived 2026-10-25)",
+            "url": "https://web.archive.org/web/20261025205506/https://marksutcliffe.ca/priorities/environment"
+          },
+          {
+            "label": "CAFES · post-election review of the 2026 environmental platform",
+            "url": "https://cafesottawa.ca/results-of-the-2026-ottawa-municipal-elections-and-the-candidates-pledge/"
           }
         ]
       }
