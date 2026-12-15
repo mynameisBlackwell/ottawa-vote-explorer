@@ -1,6 +1,6 @@
 const PAGE_SIZE = 16;
 const MAYOR = "M. Sutcliffe";
-const DATA_VERSION = "reviewed-audit-7";
+const DATA_VERSION = "reviewed-audit-8";
 const state = {
   motions: [],
   excludedMotions: [],

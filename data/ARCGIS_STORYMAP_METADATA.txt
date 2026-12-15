@@ -1,0 +1,146 @@
+Mark Sutcliffe Environmental Vote Tracker
+Metadata, collection plan, and methods
+
+Dataset purpose
+This is a curated list of Mayor Mark Sutcliffe's recorded votes on motions
+retained after an environmental-relevance review. It is not a complete vote
+history, an environmental performance score, or proof of policy impact.
+
+Sources and lineage
+- Vote and motion details: saved HowTheyVoted.ca Ottawa archive, covering
+  2022-11-01 through 2026-11-25.
+  The CSV source_url field links each retained vote to the corresponding City of
+  Ottawa eScribe meeting record. source_motion_id identifies the source motion;
+  meeting_id, agenda_item_number, and motion_id identify its meeting context.
+- Geometry: City of Ottawa ArcGIS Wards layer, dissolved to one Ottawa-wide
+  boundary. The same polygon is repeated for each year; it does not locate a vote.
+- Candidate review: 242 Sutcliffe recorded roll-call rows across
+  81 meeting dates were checked
+  against a keyword-screened candidate set. 119 candidates
+  received record-level decisions; 79 were retained and
+  40 excluded. The candidate screen was not a manual review of
+  every Council agenda item or attachment.
+
+How the fields were derived
+- The initial screen searched agenda titles, motion text, summaries, and tags
+  for environmental and transport terms. environment_terms lists matched terms;
+  environment_term_sources names the archive fields containing each match.
+- environmental_categories are automated topic labels derived from term
+  matches. They are search aids, not the inclusion decision.
+- Each candidate was reviewed against the exact motion wording and linked
+  official meeting record. The decision concerns the motion actually voted on,
+  not merely its parent report or agenda label. Accessibility, affordability,
+  or safety alone does not qualify as environmental relevance.
+- environmental_relevance is a human review classification: direct means the
+  motion expressly addresses an environmental outcome or policy; indirect means
+  a stated plausible environmental pathway exists but the motion is not itself
+  an environmental outcome decision. A separate exclusion explanation is kept
+  in the standalone app's review log.
+- environmental_screen_explanation records the motion-specific reason and
+  limitation. member_vote and motion_result are copied from the vote archive;
+  source_url points to the official City meeting record.
+- review_method identifies the record-level review approach. No field estimates
+  actual emissions, environmental effect, or the mayor's personal motive.
+- collection_method, collection_time, collection_frequency, collection_device,
+  geographic_extent, citizen_participation, licensing_note, update_method, and
+  reporting_method document how this release was assembled and maintained.
+
+Field guide: CSV vote table
+- date, year: vote date and its four-digit calendar year, from the vote archive.
+- geography_id, geography_level: Ottawa / citywide scope; no ward assignment.
+- meeting_name, meeting_id, agenda_item_number, agenda_item_title: archive
+  meeting and agenda identifiers/titles.
+- motion_summary: archive summary; may be abbreviated and is not a substitute
+  for the official motion text.
+- motion_id, source_motion_id: archive motion identifiers.
+- motion_result, vote_kind, member_name, member_vote: archived result, vote
+  record type, member, and recorded direction.
+- environment_terms, environment_categories: automated screening terms and
+  topic labels; not proof of inclusion or impact.
+- environmental_relevance, environmental_screen_explanation: human review
+  outcome and motion-specific reasoning.
+- environment_term_sources: screening term followed by the archive field(s)
+  where it matched (agenda title, motion text, summary, or agenda tags).
+- review_method: record-level review method described above.
+- geometry_available: "no"; this table intentionally has no geometry.
+- source_url: link to the official City eScribe meeting record.
+
+Field guide: annual GeoJSON
+- year, candidate_first_vote_date, candidate_last_vote_date: year and range of
+  retained vote dates in the saved archive.
+- candidate_votes_for, candidate_votes_against, candidate_vote_count,
+  candidate_for_percent: totals calculated from the retained CSV rows for that
+  year; percent is votes for divided by retained votes, times 100.
+- environment_categories: union of automated topic labels among retained rows
+  for the year.
+- source_archive_start_date, source_archive_end_date: saved archive boundaries,
+  not necessarily the first and last Sutcliffe vote in each year.
+- review_method, screening_method, source_vote_archive(_url): provenance and
+  classification process.
+- collection_method, collection_time, collection_frequency, collection_device,
+  geographic_extent, citizen_participation, communication_method,
+  licensing_note, update_method, reporting_method: collection and maintenance
+  context; recommendations are labelled as proposed, not current services.
+- geometry_source(_url): origin of the dissolved Ottawa boundary.
+- geography_id, geography_level, member_name, environmental_review_status,
+  note: scope and interpretation labels. Counts are citywide, not ward results.
+
+Classification review
+The candidate-set review was completed 2026-12-14. On 2026-12-15, the
+February 1, 2023 amendment about audible warnings and onboard accessibility for
+blind and partially sighted riders was specifically rechecked and excluded:
+the amendment addressed accessibility, not environmental policy, despite its
+parent report concerning zero-emission buses.
+
+Collection and long-term maintenance plan
+- What is collected: a record of Mayor Sutcliffe's recorded Council votes on
+  motions screened for possible environmental relevance. This is documentary
+  policy data, not field measurement or environmental monitoring.
+- How and when: collect by Council meeting as records become available in the
+  source archive. The dataset records the meeting/vote date, not time of day;
+  no continuous or hourly observations are made.
+- Frequency: this saved release uses the archive through
+  2026-11-25; it is not automatically refreshed. Proposed
+  practice is a quarterly archive review, plus a correction review when a
+  material source correction is reported. This cadence is a recommendation,
+  not a current scheduled service.
+- Equipment and software: no sensor, GPS device, or smartphone collection is
+  needed. The current workflow uses a computer, the saved JSON archive and
+  browser access to City eScribe, Python build/validation scripts, and QGIS or
+  ArcGIS for mapping and publication.
+- Geographic extent: City of Ottawa municipal jurisdiction. Individual votes
+  are citywide Council decisions; no ward, polling-place, bus-route, or
+  project-location geometry is inferred. The annual GeoJSON repeats one
+  Ottawa-wide boundary to show year totals only.
+- Citizen involvement: citizens are not currently collecting these records.
+  A future participation option could let residents suggest a missed motion or
+  report a source correction. Suggestions should include a meeting date, agenda
+  item, official source link, and reason. An editor verifies each suggestion
+  against the record, documents the decision, and does not publish personal
+  information or accept unverified submissions as votes.
+- Licensing: source citations and attribution are retained, but this package
+  does not claim an open licence for the source archive, City records, or
+  boundary geometry. Before redistribution or reuse, check the current terms
+  and licence for each source and the City geometry service. Do not treat
+  public accessibility as automatic permission to republish bulk source
+  content.
+- Updating: obtain or verify a newer source archive; record its coverage and
+  retrieval date; rebuild all exports; review new or changed candidate motions
+  against official minutes; reconcile CSV and GeoJSON totals; inspect exclusions
+  and source links; then publish the new version with its archive end date and
+  a short change note. Keep the prior validated release for comparison and
+  rollback. The current project has no verified automatic downloader or
+  scheduled refresh.
+- Communication: provide the CSV as a searchable hosted table and the annual
+  GeoJSON as citywide context, linked from the interactive viewer/StoryMap.
+  State the coverage dates, total retained/excluded, direct/indirect definitions,
+  source links, and limitations alongside the files. Use plain-language
+  explanations, an accessible downloadable table, and a visible correction
+  contact or issue route if a public review process is established.
+
+Limitations
+Archive coverage is finite and may omit records, attachments, or indirect
+effects. The first and last calendar years are partial. Vote direction describes
+the motion, not whether it was environmentally beneficial. The GeoJSON repeats
+one Ottawa polygon per year for citywide context; it has no ward or motion
+locations. The CSV should be published as a hosted table, not a point layer.

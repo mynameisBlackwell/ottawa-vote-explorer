@@ -3,15 +3,15 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#183c35">
-  <title>Mark Sutcliffe’s Environmental Vote Record | Ottawa</title>
-  <link rel="stylesheet" href="styles.css?v=reviewed-audit-7">
+  <meta name="theme-color" content="#90CAFE">
+  <title>Mark Sutcliffe Environmental Vote Tracker | Ottawa</title>
+  <link rel="stylesheet" href="styles.css?v=reviewed-audit-9">
 </head>
 <body>
   <header class="hero">
     <div class="hero-inner">
-      <p class="eyebrow"><span class="eyebrow-mark"></span> Ottawa City Council · Archive through November 25, 2026</p>
-      <h1>Mark Sutcliffe’s<br><span>environmental votes</span></h1>
+      <p class="eyebrow"><span class="eyebrow-mark"></span> Mark Sutcliffe tracker · Ottawa City Council · Archive through November 25, 2026</p>
+      <h1>Mark Sutcliffe’s<br><span>environmental vote tracker</span></h1>
       <p class="hero-copy">A sourced record of campaign commitments, independent tracker findings, and recorded Council votes.</p>
 
       <div class="promise-preview" aria-label="Campaign promise highlights">
@@ -101,23 +101,22 @@
         </div>
         <p class="meeting-context-sources">Official records: <a href="https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=e8f3b1cd-c3e7-4aa3-9cab-dec05786f0f4&amp;Agenda=Agenda&amp;lang=English" target="_blank" rel="noopener">June 11 Council agenda</a> · <a href="https://pub-ottawa.escribemeetings.com/Meeting.aspx?Id=e8f3b1cd-c3e7-4aa3-9cab-dec05786f0f4&amp;Agenda=PostMinutes&amp;lang=English" target="_blank" rel="noopener">post-meeting minutes</a>.</p>
       </section>
-      <aside class="arcgis-download-card" aria-labelledby="arcgisDownloadTitle">
-        <div class="arcgis-download-copy">
-          <p class="eyebrow dark-eyebrow">ArcGIS StoryMaps</p>
-          <h3 id="arcgisDownloadTitle">Download the map and vote records</h3>
-          <p>Use the annual Ottawa boundary layer for the map and the 79-row CSV as a searchable vote table. These are citywide records, not 79 vote locations or photos.</p>
+      <aside class="data-download-card" aria-labelledby="dataDownloadTitle">
+        <div class="data-download-copy">
+          <p class="eyebrow dark-eyebrow">Data and methods</p>
+          <h3 id="dataDownloadTitle">Download the data used in this tracker</h3>
+          <p>Download each file separately. The GeoJSON is an Ottawa-wide annual summary; the CSV is the motion-by-motion vote table. JSON files provide the reviewed candidate records, matched vote rows, and campaign evidence behind the page.</p>
         </div>
-        <div class="arcgis-download-actions">
-          <a class="arcgis-download-primary" href="data/ottawa_sutcliffe_arcgis_storymap.zip" download>Download ArcGIS upload kit <span>↓</span></a>
-          <a href="data/ottawa_sutcliffe_environmental_votes.geojson" download>Annual map layer · GeoJSON <span>↓</span></a>
-          <a href="data/ottawa_sutcliffe_environmental_votes.csv" download>79 reviewed vote records · CSV <span>↓</span></a>
+        <div class="data-download-actions">
+          <a href="data/ottawa_sutcliffe_environmental_votes.geojson" download>Annual Ottawa map summary · GeoJSON <span>↓</span></a>
+          <a href="data/ottawa_sutcliffe_environmental_votes.csv" download>79 retained votes with explanations · CSV <span>↓</span></a>
+          <a href="data/ottawa_environmental_motions.json" download>119 reviewed candidates, including exclusions · JSON <span>↓</span></a>
+          <a href="data/ottawa_all_votes_since_2022.json" download>Matched Sutcliffe vote rows · JSON <span>↓</span></a>
+          <a href="data/ottawa_all_votes_summary_since_2022.json" download>Source archive coverage dates · JSON <span>↓</span></a>
+          <a href="data/campaign_commitments.json" download>Campaign promises and evidence · JSON <span>↓</span></a>
+          <a href="data/ARCGIS_STORYMAP_METADATA.txt" download>Metadata, field definitions, and collection plan · TXT <span>↓</span></a>
         </div>
-        <p class="arcgis-download-note"><strong>Important:</strong> the CSV contains 79 records retained after individual review. The review assessed 119 flagged candidates among 242 recorded mayoral roll-call rows across 81 dates; 40 candidates were excluded with reasons shown in the review log below. A vote is included only when the decision being voted on has a substantive environmental connection; a broad report title or incidental association is not enough. For example, an amendment solely about accessibility features for blind and partially sighted bus riders is excluded even though its parent report concerns electric buses. The upload kit includes a metadata and methods guide with field definitions, data sources, and how the classifications were assigned. Copy its summary into the hosted layer/table's ArcGIS item details; the guide does not automatically populate ArcGIS metadata. This is not a review of every Council agenda item or a verified inventory of every environmental effect. The map layer has one overlapping city boundary per year; it contains no ward or individual vote locations. Upload the GeoJSON as a hosted feature layer and the CSV as a hosted table.</p>
-        <details class="arcgis-code-note">
-          <summary>Which code belongs in ArcGIS?</summary>
-          <p>This explorer is HTML, CSS, and JavaScript; its offline data builder is Python. No code is needed to upload the files. Use Arcade for Map Viewer pop-up or label expressions, Python for ArcGIS Pro geoprocessing, and JavaScript for a custom web app. A StoryMaps Embed block is for web content, not for running pasted Python or Arcade.</p>
-          <a href="https://doc.arcgis.com/en/arcgis-online/create-maps/add-layers-from-file.htm" target="_blank" rel="noopener">ArcGIS Online: add layers from files ↗</a>
-        </details>
+        <p class="data-download-note"><strong>Scope and reuse:</strong> the CSV has no geometry; use it as a table. The GeoJSON repeats one Ottawa boundary per year and does not show wards or individual vote locations. The full upstream HowTheyVoted.ca archive is not republished here because its bulk redistribution terms have not been verified. Source links are retained in the vote records; check the current terms for each source and the City boundary layer before reuse.</p>
       </aside>
       <details class="evidence-sources tracker-method">
         <summary>Which trackers—and how current?</summary>
@@ -137,6 +136,7 @@
           <p><strong>Priority is a hypothesis, not a verdict:</strong> compare files at similar stages and account for cost, staff capacity, legal/regulatory steps, deadlines, external funding, reversibility, and community input. One file advancing first does not prove motive or that another was deliberately deprioritized. A dinner, donor, or shared event is not evidence of influence without a dated, file-specific record.</p>
           <p><strong>Network evidence:</strong> use public lobbyist filings, official meeting records, campaign-finance filings, and reliably documented public roles. This review has not verified a specific business-dinner attendance list or used private whereabouts to infer an “inner circle.”</p>
           <p><strong>Vote-audit snapshot:</strong> the saved comparison was completed 2026-12-09 and checked 150 meeting pages in the archive through 2026-11-25. It reported 310 matched motions, 4 mismatches, 10 ambiguous alignments, and 33 motions without comparable member-level vote rows. These results are a dated snapshot embedded in this page; normal app startup does not refresh the City pages or rerun the audit.</p>
+          <p><strong>Collection and maintenance:</strong> this is documentary vote data, collected by Council meeting from the saved HowTheyVoted.ca archive and checked against linked City eScribe records. It records meeting dates, not times of day; no sensors, GPS, or phones are used. The archive ends 2026-11-25 and has no automatic update schedule. Quarterly review is proposed, not currently scheduled. A future public process could accept suggestions for missed motions or corrections, with an editor verifying each against official records; citizens are not currently collecting the data. The scope is Ottawa City Council citywide, not ward or project locations. Before redistribution, check source and boundary-data terms; public access alone does not grant a blanket reuse licence. The CSV table and annual citywide GeoJSON are communicated with source links, coverage dates, classifications, exclusions, and limitations.</p>
           <p><strong>Separate rubrics:</strong> <a href="https://www.ottawavotes.info/#sources" target="_blank" rel="noopener">OttawaVotes.info</a> describes its own affordability scoring and says its roll calls come from City eScribe and its promise tracking from Ottawa Accountability. Those affordability judgments are not official vote labels and are not imported as environmental scores here.</p>
           <p><strong>Vote inclusion rule:</strong> classify the motion Sutcliffe actually voted on—not its parent report, agenda category, or nearby policy. Include it only when that decision itself addresses an environmental outcome or a specific environmental policy/process. Accessibility, affordability, and safety goals are not environmental votes merely because they occur within a transit or zero-emission-bus file. The February 1, 2023 amendment about audible warnings and onboard accessibility for blind and partially sighted riders is therefore excluded; the separate January 25 vote about referring the zero-emission bus funding report remains listed as a vote on the program’s funding-review process.</p>
           <p><strong>Campaign coverage and inclusion rule (reviewed 2026-12-14):</strong> the six issue cards contain 30 tracked claim entries from the archived 2022 environmental platform and archived 2026 environment platform, cross-checked against Ecology Ottawa's scan, named promise trackers, and CAFES's post-election platform review. Each entry has an evidence status, date, explanation, and source links. Direct environmental promises are included, along with a small set of transport-access/infrastructure proposals only where a plausible environmental co-benefit is stated; those are labelled as co-benefits, not emissions results. Campaign-reported figures remain attributed to the campaign; tracker disagreements are described rather than averaged; new-term promises are “not assessed” unless dated delivery evidence was found. This is a source-based review of the named materials—not a claim to have captured every speech, every general-platform commitment, or every environmental effect.</p>
@@ -237,13 +237,13 @@
       </details>
 
       <details class="note-panel">
-        <summary>Download map files for QGIS</summary>
+        <summary>Source records and geographic data</summary>
         <div class="source-links">
-          <a href="data/ottawa_sutcliffe_arcgis_storymap.zip" download>ArcGIS StoryMaps upload kit · ZIP <span>↓</span></a>
-          <a href="data/ottawa_sutcliffe_environmental_votes.csv" download>Motion-by-motion vote CSV <span>↓</span></a>
-          <a href="data/ottawa_sutcliffe_environmental_votes.geojson" download>Annual Ottawa map layer · GeoJSON <span>↓</span></a>
+          <a href="https://howtheyvoted.ca/" target="_blank" rel="noopener">HowTheyVoted.ca · archived vote source <span>↗</span></a>
+          <a href="https://pub-ottawa.escribemeetings.com/" target="_blank" rel="noopener">City of Ottawa eScribe · official meeting records <span>↗</span></a>
+          <a href="https://maps.ottawa.ca/arcgis/rest/services/Wards/MapServer/0" target="_blank" rel="noopener">City of Ottawa ArcGIS · boundary source <span>↗</span></a>
         </div>
-        <p class="note-small">The GeoJSON summarizes Ottawa-wide annual totals; it is not ward-level or motion-location data. The CSV contains 79 retained, individually reviewed votes with their explanations and official source links, with no geometry.</p>
+        <p class="note-small">The review covers 119 environmental-screen candidates matched to recorded mayoral votes: 79 retained and 40 excluded with reasons. The annual map is citywide context only; no ward or project location is inferred.</p>
       </details>
     </section>
   </main>
@@ -252,6 +252,6 @@
     <span>Vote source: <a href="https://howtheyvoted.ca/" target="_blank" rel="noopener">HowTheyVoted.ca</a>. Individual votes link to City meeting records.</span>
     <span>End of this dated review · Vote archive through November 25, 2026 · Updated December 14, 2026.</span>
   </footer>
-  <script src="app.js?v=reviewed-audit-7"></script>
+  <script src="app.js?v=reviewed-audit-8"></script>
 </body>
 </html>

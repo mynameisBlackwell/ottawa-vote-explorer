@@ -14,9 +14,11 @@ To publish it:
 5. Preview the StoryMap at desktop and mobile sizes and confirm the hosted app
    is accessible to its intended readers.
 
-The package contains only the web app, its required static data, the ArcGIS
-upload kit, and this note. Its vote data includes the reviewed environmental
-candidates, both retained and excluded, with a record-level explanation.
+The package contains the web app, its required static data, a separate
+downloadable metadata guide, and this note. Its vote data includes the
+reviewed environmental candidates, both retained and excluded, with a
+record-level explanation. It does not redistribute the full upstream
+HowTheyVoted.ca archive; check source terms before bulk reuse.
 The review covered all recorded Sutcliffe roll-call rows in the saved archive;
 it is not a review of every Council agenda item or a verified inventory of
 every environmental effect.
