@@ -41,31 +41,31 @@
     <section id="methodology" class="quality-methodology" aria-labelledby="methodologyTitle">
       <p class="eyebrow dark-eyebrow">Sources · screening · review · validation</p>
       <h2 id="methodologyTitle">How the vote data was collected and checked</h2>
-      <p class="quality-methodology-intro">This is a documented, reproducible review of a saved vote archive—not a sensor study, a complete review of every Council agenda item, or a formally certified statistical product.</p>
+      <p class="quality-methodology-intro">I built this tracker from a saved vote archive and documented how I screened, reviewed, and checked the records. It is not a sensor study, a complete review of every Council agenda item, or a formally certified statistical product.</p>
       <div class="quality-methodology-grid">
         <article>
-          <h3>1. Collect and define scope</h3>
-          <p>Start from the saved HowTheyVoted.ca Ottawa archive, covering <strong>November 1, 2022–November 25, 2026</strong>. It contains 524 indexed dates, 629 meeting records, 6,601 agenda items, and 242 Sutcliffe roll-call rows across 81 dates. These are meeting-date records; no time-of-day, sensor, GPS, or citizen-collected measurements are involved.</p>
+          <h3>1. I defined the scope</h3>
+          <p>I used the saved HowTheyVoted.ca Ottawa archive, covering <strong>November 1, 2022–November 25, 2026</strong>. It contains 524 indexed dates, 629 meeting records, 6,601 agenda items, and 242 Sutcliffe roll-call rows across 81 dates. I recorded meeting dates, not times of day; I did not collect sensor, GPS, or citizen-measured data.</p>
         </article>
         <article>
-          <h3>2. Screen candidates</h3>
-          <p>Search agenda titles, motion text, summaries, and tags for environmental and transport terms. The screen identifies candidates; term matches and automated topic labels do <strong>not</strong> decide inclusion. The 119 candidates were drawn from the 242 mayoral roll-call rows. The other agenda items were not individually classified.</p>
+          <h3>2. I screened for candidates</h3>
+          <p>I searched agenda titles, motion text, summaries, and tags for environmental and transport terms. This screen identified candidates; term matches and automated topic labels did <strong>not</strong> decide inclusion. The 119 candidates came from the 242 mayoral roll-call rows. I did not individually classify the other agenda items.</p>
         </article>
         <article>
-          <h3>3. Review the motion itself</h3>
-          <p>Check each candidate’s exact motion wording and linked City eScribe record. Retain it only when the decision itself has a substantive environmental connection; explain the reasoning and classify it as direct or indirect. This produced <strong>79 retained votes and 40 exclusions</strong>. An accessibility-only amendment is excluded even if its parent report concerns electric buses.</p>
+          <h3>3. I reviewed each motion</h3>
+          <p>I checked each candidate’s exact motion wording and linked City eScribe record. I retained a vote only when the decision itself had a substantive environmental connection, and recorded my reasoning and whether the connection was direct or indirect. I retained <strong>79 votes and excluded 40 candidates</strong>. For example, I excluded an accessibility-only amendment even though its parent report concerned electric buses.</p>
         </article>
         <article>
-          <h3>4. Validate the outputs</h3>
-          <p>The build checks source and generated date, motion, vote-row, identity, and choice counts; JSON/CSV field agreement; role totals; official source links; and annual GeoJSON vote totals against the CSV. It also checks the map geometry and the contents of the downloadable bundle. The focused backend suite has 12 regression tests.</p>
+          <h3>4. I validated the outputs</h3>
+          <p>I ran the build checks for source and generated date, motion, vote-row, identity, and choice counts; JSON/CSV field agreement; role totals; official source links; and annual GeoJSON vote totals against the CSV. I also checked the map geometry and downloadable bundle contents. The focused backend suite contains 12 regression tests.</p>
         </article>
       </div>
       <div class="quality-assessment">
         <h3>What “quality” means here—and what it does not</h3>
-        <p><strong>Good documented controls:</strong> source links and archive dates are retained; the inclusion rule is motion-specific; decisions have explanations; candidate review is fail-closed when no decision is recorded; output totals are reconciled; and builds/tests can be rerun.</p>
-        <p><strong>Not formally certified:</strong> this project does not claim compliance with an external data-quality or statistical standard. The available record does not establish independent double-coding of all 119 decisions or an inter-reviewer agreement score. Automated checks catch structural and reconciliation errors; they cannot prove that every environmental judgment is correct.</p>
-        <p><strong>Known limits:</strong> keyword screening can miss relevant motions that use different language; only the 119 flagged candidates received motion-level environmental decisions, not all 6,601 agenda items or attachments. Coverage and accuracy also depend on the saved upstream archive and the availability of official records. A vote records a choice, not environmental impact, implementation, or personal motive. The archive is not refreshed automatically. Quarterly review is proposed, not currently scheduled.</p>
-        <p class="quality-audit-note"><strong>Separate cross-check:</strong> a dated review of 150 City meeting pages (completed December 9, 2026) reported 310 matched motions, 4 mismatches, 10 ambiguous alignments, and 33 motions without comparable member-level vote rows. Those results are disclosed separately; they do not mean every one of the 79 environmental votes could be independently confirmed from a recorded division.</p>
+        <p><strong>Controls I use:</strong> I retain source links and archive dates, apply a motion-specific inclusion rule, explain my decisions, require a recorded decision for each candidate, reconcile output totals, and keep the build and tests rerunnable.</p>
+        <p><strong>Not formally certified:</strong> I do not claim compliance with an external data-quality or statistical standard. My available records do not establish independent double-coding of all 119 decisions or an inter-reviewer agreement score. My automated checks catch structural and reconciliation errors; they cannot prove that every environmental judgment is correct.</p>
+        <p><strong>Known limits:</strong> My keyword screen can miss relevant motions that use different language. I made motion-level environmental decisions for the 119 flagged candidates, not all 6,601 agenda items or attachments. Coverage and accuracy also depend on the saved upstream archive and the availability of official records. A vote records a choice, not environmental impact, implementation, or personal motive. I do not refresh the archive automatically. I propose quarterly reviews; they are not currently scheduled.</p>
+        <p class="quality-audit-note"><strong>Separate cross-check:</strong> I also reviewed 150 City meeting pages on December 9, 2026. That review found 310 matched motions, 4 mismatches, 10 ambiguous alignments, and 33 motions without comparable member-level vote rows. I report those results separately; they do not mean I independently confirmed every one of the 79 environmental votes from a recorded division.</p>
         <p class="quality-method-links">Read the <a href="data/ARCGIS_STORYMAP_METADATA.txt" download>full metadata and collection plan</a>, inspect the <a href="#vote-record">vote-by-vote explanations</a>, or open the <a href="#campaign-check">campaign evidence and source notes</a>.</p>
       </div>
     </section>
