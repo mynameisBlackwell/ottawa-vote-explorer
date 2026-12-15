@@ -279,9 +279,9 @@
         "motion text"
       ]
     },
-    "environmental_included": true,
-    "environmental_relevance": "direct",
-    "environmental_screen_explanation": "This amendment to the zero-emission bus funding report adds accessibility and pedestrian-safety information. Its environmental link is the electric-bus program; the vote does not establish that the safety changes were implemented.",
+    "environmental_included": false,
+    "environmental_relevance": "excluded",
+    "environmental_screen_explanation": "Excluded after review: this February 1, 2023 amendment adds accessibility information about audible warnings and onboard features for blind and partially sighted transit users. Although the parent report concerns zero-emission buses, the amendment's decision is accessibility and pedestrian safety, not bus procurement, emissions, or environmental policy.",
     "environmental_review_status": "reviewed"
   },
   {
