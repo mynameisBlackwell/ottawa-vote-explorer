@@ -1,4 +1,4 @@
-Mark Sutcliffe Environmental Vote Tracker
+Sutcliffe Tracker | Mark Sutcliffe Environmental Vote Tracker
 Metadata, collection plan, and methods
 
 Dataset purpose
@@ -44,6 +44,24 @@ How the fields were derived
 - collection_method, collection_time, collection_frequency, collection_device,
   geographic_extent, citizen_participation, licensing_note, update_method, and
   reporting_method document how this release was assembled and maintained.
+
+Quality controls and status
+- The build independently counts source dates, meetings, agenda items, motions,
+  vote rows, and vote fingerprints, then reconciles generated counts, identities,
+  and choices against those source values.
+- Validation checks JSON/CSV field agreement, role-specific totals, official
+  source links, year-by-year GeoJSON vote totals against the retained CSV, and
+  the expected contents of the GIS and standalone-site bundles.
+- The focused backend test suite exercises source-integrity failures,
+  mismatched outputs, unreviewed candidates, joins, and publication behavior.
+- These are reproducible project-level controls, not external certification.
+  The project does not claim compliance with a named data-quality/statistical
+  standard, independent double-coding of all decisions, or a measured
+  inter-reviewer agreement score. Automated checks cannot validate the
+  substantive correctness of every human environmental classification.
+- Coverage is limited to the saved archive and keyword-screened candidate set.
+  Relevant items omitted by the archive or not captured by the terms may be
+  missed; the full Council agenda and all attachments were not manually reviewed.
 
 Field guide: CSV vote table
 - date, year: vote date and its four-digit calendar year, from the vote archive.

@@ -4,15 +4,15 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#90CAFE">
-  <title>Mark Sutcliffe Environmental Vote Tracker | Ottawa</title>
-  <link rel="stylesheet" href="styles.css?v=reviewed-audit-10">
+  <title>Sutcliffe Tracker | Mark Sutcliffe’s Environmental Votes | Ottawa</title>
+  <link rel="stylesheet" href="styles.css?v=reviewed-audit-11">
 </head>
 <body>
   <header class="hero">
     <div class="hero-inner">
-      <p class="eyebrow"><span class="eyebrow-mark"></span> Mark Sutcliffe tracker · Ottawa City Council · Archive through November 25, 2026</p>
-      <h1>Mark Sutcliffe’s<br><span>environmental vote tracker</span></h1>
-      <p class="hero-copy">A sourced record of campaign commitments, independent tracker findings, and recorded Council votes.</p>
+      <p class="eyebrow"><span class="eyebrow-mark"></span> Sutcliffe Tracker · Ottawa City Council · Archive through November 25, 2026</p>
+      <h1>Sutcliffe Tracker<br><span>Mark Sutcliffe’s environmental votes</span></h1>
+      <p class="hero-copy">A sourced record of Mark Sutcliffe’s environmental votes, campaign commitments, and independent tracker findings.</p>
 
       <div class="promise-preview" aria-label="Campaign promise highlights">
         <p><span>2022</span> One million trees · electric or hybrid city fleet by 2030</p>
@@ -32,11 +32,44 @@
         </div>
         <p class="score-footnote">For / against describes the motion—not whether it was good or bad for the environment.</p>
       </div>
+      <a class="jump-link" href="#methodology">How the data was reviewed <span aria-hidden="true">↓</span></a>
       <a class="jump-link" href="#campaign-check">Campaign and Council record <span aria-hidden="true">↓</span></a>
     </div>
   </header>
 
   <main>
+    <section id="methodology" class="quality-methodology" aria-labelledby="methodologyTitle">
+      <p class="eyebrow dark-eyebrow">Sources · screening · review · validation</p>
+      <h2 id="methodologyTitle">How the vote data was collected and checked</h2>
+      <p class="quality-methodology-intro">This is a documented, reproducible review of a saved vote archive—not a sensor study, a complete review of every Council agenda item, or a formally certified statistical product.</p>
+      <div class="quality-methodology-grid">
+        <article>
+          <h3>1. Collect and define scope</h3>
+          <p>Start from the saved HowTheyVoted.ca Ottawa archive, covering <strong>November 1, 2022–November 25, 2026</strong>. It contains 524 indexed dates, 629 meeting records, 6,601 agenda items, and 242 Sutcliffe roll-call rows across 81 dates. These are meeting-date records; no time-of-day, sensor, GPS, or citizen-collected measurements are involved.</p>
+        </article>
+        <article>
+          <h3>2. Screen candidates</h3>
+          <p>Search agenda titles, motion text, summaries, and tags for environmental and transport terms. The screen identifies candidates; term matches and automated topic labels do <strong>not</strong> decide inclusion. The 119 candidates were drawn from the 242 mayoral roll-call rows. The other agenda items were not individually classified.</p>
+        </article>
+        <article>
+          <h3>3. Review the motion itself</h3>
+          <p>Check each candidate’s exact motion wording and linked City eScribe record. Retain it only when the decision itself has a substantive environmental connection; explain the reasoning and classify it as direct or indirect. This produced <strong>79 retained votes and 40 exclusions</strong>. An accessibility-only amendment is excluded even if its parent report concerns electric buses.</p>
+        </article>
+        <article>
+          <h3>4. Validate the outputs</h3>
+          <p>The build checks source and generated date, motion, vote-row, identity, and choice counts; JSON/CSV field agreement; role totals; official source links; and annual GeoJSON vote totals against the CSV. It also checks the map geometry and the contents of the downloadable bundle. The focused backend suite has 12 regression tests.</p>
+        </article>
+      </div>
+      <div class="quality-assessment">
+        <h3>What “quality” means here—and what it does not</h3>
+        <p><strong>Good documented controls:</strong> source links and archive dates are retained; the inclusion rule is motion-specific; decisions have explanations; candidate review is fail-closed when no decision is recorded; output totals are reconciled; and builds/tests can be rerun.</p>
+        <p><strong>Not formally certified:</strong> this project does not claim compliance with an external data-quality or statistical standard. The available record does not establish independent double-coding of all 119 decisions or an inter-reviewer agreement score. Automated checks catch structural and reconciliation errors; they cannot prove that every environmental judgment is correct.</p>
+        <p><strong>Known limits:</strong> keyword screening can miss relevant motions that use different language; only the 119 flagged candidates received motion-level environmental decisions, not all 6,601 agenda items or attachments. Coverage and accuracy also depend on the saved upstream archive and the availability of official records. A vote records a choice, not environmental impact, implementation, or personal motive. The archive is not refreshed automatically. Quarterly review is proposed, not currently scheduled.</p>
+        <p class="quality-audit-note"><strong>Separate cross-check:</strong> a dated review of 150 City meeting pages (completed December 9, 2026) reported 310 matched motions, 4 mismatches, 10 ambiguous alignments, and 33 motions without comparable member-level vote rows. Those results are disclosed separately; they do not mean every one of the 79 environmental votes could be independently confirmed from a recorded division.</p>
+        <p class="quality-method-links">Read the <a href="data/ARCGIS_STORYMAP_METADATA.txt" download>full metadata and collection plan</a>, inspect the <a href="#vote-record">vote-by-vote explanations</a>, or open the <a href="#campaign-check">campaign evidence and source notes</a>.</p>
+      </div>
+    </section>
+
     <section id="campaign-check" class="campaign-section">
       <div class="record-heading">
         <div>
@@ -135,12 +168,10 @@
           <p><strong>Status labels:</strong> “Reported complete” attributes completion to the named source; “partial” means an action began but results are not established; “changed” records a revised target; “disputed” means sources use different accounting or scopes; “unknown” means this review found no current status, not that no work occurred; and “not assessed” marks a new 2026-2030 promise.</p>
           <p><strong>Priority is a hypothesis, not a verdict:</strong> compare files at similar stages and account for cost, staff capacity, legal/regulatory steps, deadlines, external funding, reversibility, and community input. One file advancing first does not prove motive or that another was deliberately deprioritized. A dinner, donor, or shared event is not evidence of influence without a dated, file-specific record.</p>
           <p><strong>Network evidence:</strong> use public lobbyist filings, official meeting records, campaign-finance filings, and reliably documented public roles. This review has not verified a specific business-dinner attendance list or used private whereabouts to infer an “inner circle.”</p>
-          <p><strong>Vote-audit snapshot:</strong> the saved comparison was completed 2026-12-09 and checked 150 meeting pages in the archive through 2026-11-25. It reported 310 matched motions, 4 mismatches, 10 ambiguous alignments, and 33 motions without comparable member-level vote rows. These results are a dated snapshot embedded in this page; normal app startup does not refresh the City pages or rerun the audit.</p>
-          <p><strong>Collection and maintenance:</strong> this is documentary vote data, collected by Council meeting from the saved HowTheyVoted.ca archive and checked against linked City eScribe records. It records meeting dates, not times of day; no sensors, GPS, or phones are used. The archive ends 2026-11-25 and has no automatic update schedule. Quarterly review is proposed, not currently scheduled. A future public process could accept suggestions for missed motions or corrections, with an editor verifying each against official records; citizens are not currently collecting the data. The scope is Ottawa City Council citywide, not ward or project locations. Before redistribution, check source and boundary-data terms; public access alone does not grant a blanket reuse licence. The CSV table and annual citywide GeoJSON are communicated with source links, coverage dates, classifications, exclusions, and limitations.</p>
+          <p><strong>Vote-data collection and quality:</strong> see the <a href="#methodology">methodology and quality review</a> for the archive coverage, candidate-screening rule, motion-level review, output validation, and limits on claiming formal standards compliance.</p>
           <p><strong>Separate rubrics:</strong> <a href="https://www.ottawavotes.info/#sources" target="_blank" rel="noopener">OttawaVotes.info</a> describes its own affordability scoring and says its roll calls come from City eScribe and its promise tracking from Ottawa Accountability. Those affordability judgments are not official vote labels and are not imported as environmental scores here.</p>
           <p><strong>Vote inclusion rule:</strong> classify the motion Sutcliffe actually voted on—not its parent report, agenda category, or nearby policy. Include it only when that decision itself addresses an environmental outcome or a specific environmental policy/process. Accessibility, affordability, and safety goals are not environmental votes merely because they occur within a transit or zero-emission-bus file. The February 1, 2023 amendment about audible warnings and onboard accessibility for blind and partially sighted riders is therefore excluded; the separate January 25 vote about referring the zero-emission bus funding report remains listed as a vote on the program’s funding-review process.</p>
           <p><strong>Campaign coverage and inclusion rule (reviewed 2026-12-14):</strong> the six issue cards contain 30 tracked claim entries from the archived 2022 environmental platform and archived 2026 environment platform, cross-checked against Ecology Ottawa's scan, named promise trackers, and CAFES's post-election platform review. Each entry has an evidence status, date, explanation, and source links. Direct environmental promises are included, along with a small set of transport-access/infrastructure proposals only where a plausible environmental co-benefit is stated; those are labelled as co-benefits, not emissions results. Campaign-reported figures remain attributed to the campaign; tracker disagreements are described rather than averaged; new-term promises are “not assessed” unless dated delivery evidence was found. This is a source-based review of the named materials—not a claim to have captured every speech, every general-platform commitment, or every environmental effect.</p>
-          <p><strong>Archive coverage review (2026-12-14):</strong> the saved HowTheyVoted archive has 524 indexed dates, 629 meeting records, and 6,601 agenda items from 2022-11-01 through 2026-11-25; it contains 242 Sutcliffe roll-call rows across 81 dates. I reviewed all 119 environmental-screen candidates that matched those mayoral vote rows: 79 were retained and 40 excluded with record-specific reasons. This is a review of the flagged candidate set, not a manual assessment of all 6,601 agenda items, attachments, or City meetings absent from the archive. “Direct” and “indirect” describe the stated connection, not whether the motion improved environmental outcomes.</p>
         </div>
       </details>
       <details class="evidence-sources methodology">
