@@ -5733,6 +5733,10 @@
           "Conservation, Waste & Waterways"
         ],
         "environmental_review_status": "record_level_reviewed_candidates",
+        "review_method": "Manual review of the exact motion and its linked official meeting record",
+        "screening_method": "Keyword screening of agenda title, motion text, summary, and agenda tags; keyword matches are candidates, not automatic environmental classifications",
+        "source_vote_archive": "HowTheyVoted.ca Ottawa vote archive",
+        "source_vote_archive_url": "https://howtheyvoted.ca/",
         "geometry_source": "City of Ottawa ArcGIS Wards layer, dissolved to city boundary",
         "geometry_source_url": "https://maps.ottawa.ca/arcgis/rest/services/Wards/MapServer/0",
         "note": "The same citywide total applies to Ottawa as a whole; this is not a ward-level vote result."
@@ -11471,6 +11475,10 @@
           "Transportation & Mobility"
         ],
         "environmental_review_status": "record_level_reviewed_candidates",
+        "review_method": "Manual review of the exact motion and its linked official meeting record",
+        "screening_method": "Keyword screening of agenda title, motion text, summary, and agenda tags; keyword matches are candidates, not automatic environmental classifications",
+        "source_vote_archive": "HowTheyVoted.ca Ottawa vote archive",
+        "source_vote_archive_url": "https://howtheyvoted.ca/",
         "geometry_source": "City of Ottawa ArcGIS Wards layer, dissolved to city boundary",
         "geometry_source_url": "https://maps.ottawa.ca/arcgis/rest/services/Wards/MapServer/0",
         "note": "The same citywide total applies to Ottawa as a whole; this is not a ward-level vote result."
@@ -17209,6 +17217,10 @@
           "Transportation & Mobility"
         ],
         "environmental_review_status": "record_level_reviewed_candidates",
+        "review_method": "Manual review of the exact motion and its linked official meeting record",
+        "screening_method": "Keyword screening of agenda title, motion text, summary, and agenda tags; keyword matches are candidates, not automatic environmental classifications",
+        "source_vote_archive": "HowTheyVoted.ca Ottawa vote archive",
+        "source_vote_archive_url": "https://howtheyvoted.ca/",
         "geometry_source": "City of Ottawa ArcGIS Wards layer, dissolved to city boundary",
         "geometry_source_url": "https://maps.ottawa.ca/arcgis/rest/services/Wards/MapServer/0",
         "note": "The same citywide total applies to Ottawa as a whole; this is not a ward-level vote result."
@@ -22947,6 +22959,10 @@
           "Transportation & Mobility"
         ],
         "environmental_review_status": "record_level_reviewed_candidates",
+        "review_method": "Manual review of the exact motion and its linked official meeting record",
+        "screening_method": "Keyword screening of agenda title, motion text, summary, and agenda tags; keyword matches are candidates, not automatic environmental classifications",
+        "source_vote_archive": "HowTheyVoted.ca Ottawa vote archive",
+        "source_vote_archive_url": "https://howtheyvoted.ca/",
         "geometry_source": "City of Ottawa ArcGIS Wards layer, dissolved to city boundary",
         "geometry_source_url": "https://maps.ottawa.ca/arcgis/rest/services/Wards/MapServer/0",
         "note": "The same citywide total applies to Ottawa as a whole; this is not a ward-level vote result."
@@ -28685,6 +28701,10 @@
           "Transportation & Mobility"
         ],
         "environmental_review_status": "record_level_reviewed_candidates",
+        "review_method": "Manual review of the exact motion and its linked official meeting record",
+        "screening_method": "Keyword screening of agenda title, motion text, summary, and agenda tags; keyword matches are candidates, not automatic environmental classifications",
+        "source_vote_archive": "HowTheyVoted.ca Ottawa vote archive",
+        "source_vote_archive_url": "https://howtheyvoted.ca/",
         "geometry_source": "City of Ottawa ArcGIS Wards layer, dissolved to city boundary",
         "geometry_source_url": "https://maps.ottawa.ca/arcgis/rest/services/Wards/MapServer/0",
         "note": "The same citywide total applies to Ottawa as a whole; this is not a ward-level vote result."
