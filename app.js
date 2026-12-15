@@ -1,6 +1,6 @@
 const PAGE_SIZE = 16;
 const MAYOR = "M. Sutcliffe";
-const DATA_VERSION = "reviewed-audit-8";
+const DATA_VERSION = "reviewed-audit-9";
 const state = {
   motions: [],
   excludedMotions: [],
@@ -140,8 +140,11 @@ function bindControls() {
     render();
   });
   $("#showMore").addEventListener("click", () => {
-    state.shown += PAGE_SIZE;
-    renderList();
+    const motions = filteredMotions();
+    state.shown = state.shown >= motions.length
+      ? PAGE_SIZE
+      : Math.min(state.shown + PAGE_SIZE, motions.length);
+    renderList(motions);
   });
   $("#campaignList").addEventListener("click", (event) => {
     const button = event.target.closest("button[data-source-motion-id]");
@@ -282,7 +285,10 @@ function renderList(motions = filteredMotions()) {
   $("#motionList").innerHTML = shown.length
     ? shown.map(renderMotion).join("")
     : '<p class="empty-state">No votes match these filters.</p>';
-  $("#showMore").hidden = motions.length <= shown.length;
+  const showMore = $("#showMore");
+  showMore.hidden = motions.length <= PAGE_SIZE;
+  showMore.textContent = shown.length >= motions.length ? "Show less votes" : "Show more votes";
+  showMore.setAttribute("aria-expanded", String(shown.length >= motions.length));
 }
 
 function renderMotion(motion) {
