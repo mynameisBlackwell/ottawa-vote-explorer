@@ -210,9 +210,13 @@ function renderProgress(entries) {
 }
 
 function renderEvidenceSources(sources, label) {
-  const links = sources.map((source) => (
-    `<li><a href="${escapeAttribute(source.url)}" target="_blank" rel="noopener">${escapeHtml(source.label)} ↗</a></li>`
-  )).join("");
+  const links = sources.map((source) => {
+    const url = safeExternalUrl(source.url);
+    return url
+      ? `<li><a href="${escapeAttribute(url)}" target="_blank" rel="noopener">${escapeHtml(source.label)} ↗</a></li>`
+      : "";
+  }).join("");
+  if (!links) return "";
   return `<details class="evidence-sources"><summary>${label}</summary><ul>${links}</ul></details>`;
 }
 
@@ -302,10 +306,11 @@ function renderMotion(motion) {
   const agendaTitle = motion.agenda_item_title
     ? `<p class="agenda-item-title"><strong>City agenda item:</strong> ${escapeHtml(motion.agenda_item_title)}</p>`
     : '<p class="agenda-item-title">City agenda title unavailable in saved record.</p>';
+  const sourceUrl = safeExternalUrl(motion.source_url);
   const motionText = motion.motion_text
-    ? `<details class="motion-detail"><summary>Archived motion text &amp; official source</summary><p class="motion-detail-note">The vote archive's motion text may be abbreviated. The City agenda title is shown separately above.</p><p>${escapeHtml(motion.motion_text)}</p>${motion.source_url ? `<a href="${escapeAttribute(motion.source_url)}" target="_blank" rel="noopener">Open official meeting record ↗</a>` : ""}</details>`
-    : motion.source_url
-      ? `<a class="source-link" href="${escapeAttribute(motion.source_url)}" target="_blank" rel="noopener">Official meeting record ↗</a>`
+    ? `<details class="motion-detail"><summary>Archived motion text &amp; official source</summary><p class="motion-detail-note">The vote archive's motion text may be abbreviated. The City agenda title is shown separately above.</p><p>${escapeHtml(motion.motion_text)}</p>${sourceUrl ? `<a href="${escapeAttribute(sourceUrl)}" target="_blank" rel="noopener">Open official meeting record ↗</a>` : ""}</details>`
+    : sourceUrl
+      ? `<a class="source-link" href="${escapeAttribute(sourceUrl)}" target="_blank" rel="noopener">Official meeting record ↗</a>`
       : "";
   const relevanceLabel = motion.environmental_relevance === "direct"
     ? "Reviewed · direct connection"
@@ -335,8 +340,9 @@ function renderReviewExclusions() {
     `${formatNumber(exclusions.length)} candidate records excluded after review`;
   $("#reviewExclusionsList").innerHTML = exclusions.map((motion) => {
     const title = motion.motion_summary || motion.agenda_item_title || "Motion title unavailable";
-    const sourceLink = motion.source_url
-      ? ` <a href="${escapeAttribute(motion.source_url)}" target="_blank" rel="noopener">Official meeting record ↗</a>`
+    const sourceUrl = safeExternalUrl(motion.source_url);
+    const sourceLink = sourceUrl
+      ? ` <a href="${escapeAttribute(sourceUrl)}" target="_blank" rel="noopener">Official meeting record ↗</a>`
       : "";
     return `<p><strong>${escapeHtml(formatDate(motion.date))} · ${escapeHtml(title)}:</strong> ${escapeHtml(motion.environmental_screen_explanation)}${sourceLink}</p>`;
   }).join("");
@@ -350,6 +356,16 @@ function escapeHtml(value) {
 
 function escapeAttribute(value) {
   return escapeHtml(value).replace(/"/g, "&quot;").replace(/`/g, "&#96;");
+}
+
+function safeExternalUrl(value) {
+  try {
+    const url = new URL(String(value ?? ""));
+    if (url.protocol !== "https:" || url.username || url.password) return "";
+    return url.href;
+  } catch {
+    return "";
+  }
 }
 
 loadData().catch((error) => {

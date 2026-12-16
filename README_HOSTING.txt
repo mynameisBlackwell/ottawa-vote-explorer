@@ -26,3 +26,9 @@ every environmental effect.
 No separate runtime or server is included. This site uses HTML, CSS, and
 JavaScript and runs in a browser when served over HTTPS. ArcGIS Arcade is for
 map expressions; it does not execute this complete website.
+
+Security: this static site has no user accounts or private application server.
+The deployment repository includes a Content Security Policy, HTTPS-only
+rendering of data-provided source links, a release-check workflow, and a
+security reporting policy. See SECURITY.md for current maintainer and reporting
+limitations.
