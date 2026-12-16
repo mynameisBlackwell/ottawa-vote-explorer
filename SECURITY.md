@@ -2,15 +2,17 @@
 
 ## Reporting a concern
 
-Do not post credentials, private information, or an unpatched vulnerability in a public issue. GitHub currently reports private vulnerability reporting as disabled for this repository, and the available API did not let me enable it. The maintainer must enable that option in the repository's **Settings → Code security and analysis** and verify that **Security → Report a vulnerability** is available before treating this repository as ready for confidential vulnerability reports.
+Please use the repository's **Security** tab and choose **Report a vulnerability** for a suspected security issue. Private vulnerability reporting is enabled. Do not post credentials, private information, or an unpatched vulnerability in a public issue.
 
-For non-sensitive website problems, use a regular GitHub issue. Until private reporting is enabled, ask the maintainer to arrange a private contact before sharing sensitive technical details.
+For non-sensitive website problems, use a regular GitHub issue.
 
 ## Scope and safeguards
 
 The tracker is a static website hosted by GitHub Pages. It does not provide user accounts, accept user-submitted records, or operate a private application server. The published page uses a Content Security Policy, loads scripts locally, and only renders data-provided source links when they use HTTPS.
 
-GitHub secret scanning, push protection, Dependabot vulnerability alerts, and Dependabot security updates are enabled. Dependabot checks the pinned GitHub Actions dependency weekly. A workflow checks JavaScript syntax, required data files, JSON parsing, and source URL schemes on pushes and pull requests.
+GitHub secret scanning, push protection, private vulnerability reporting, Dependabot vulnerability alerts, and Dependabot security updates are enabled. Dependabot checks the pinned GitHub Actions dependency weekly. A workflow checks JavaScript syntax, required data files, JSON parsing, and source URL schemes on pushes and pull requests. A separate hourly workflow checks the public page and essential downloads; failure notifications depend on the maintainer's GitHub notification settings.
+
+GitHub Pages serves this site over HTTPS with HSTS. This repository cannot configure arbitrary HTTP response headers for Pages. The in-page CSP cannot set `frame-ancestors`; if protection against other sites embedding this page becomes necessary, move to a host that supports response-header configuration.
 
 ## Maintainer and response
 
