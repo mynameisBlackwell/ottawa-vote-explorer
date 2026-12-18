@@ -51,6 +51,10 @@ main { width: min(1080px, calc(100% - 64px)); margin: 0 auto; }
 .quality-assessment h3 { margin-bottom: -2px; }
 .quality-method-links { padding-top: 9px; border-top: 1px solid #d4e5f2; }
 .quality-method-links a { color: #245d8a; font-weight: 700; text-decoration: underline; text-underline-offset: 2px; }
+.tracker-overview { margin: 24px 0 0; padding: 20px 24px; border: 1px solid var(--line); border-left: 4px solid var(--accent); background: #fff; }
+.tracker-overview > h2 { margin: 4px 0 12px; font-family: Georgia, "Times New Roman", serif; font-size: 24px; font-weight: 500; letter-spacing: -.025em; }
+.tracker-overview .promise-preview { margin-top: 0; }
+.tracker-overview .scorecard { margin-top: 16px; }
 .campaign-section { padding: 58px 0 36px; scroll-margin-top: 20px; }
 .campaign-grid { display: grid; gap: 17px; }
 .campaign-comparison { overflow: hidden; border: 1px solid var(--line); border-radius: 3px; background: #fff; box-shadow: none; }
@@ -228,6 +232,8 @@ main { width: min(1080px, calc(100% - 64px)); margin: 0 auto; }
   .quality-methodology-grid { gap: 8px; }
   .quality-methodology-grid article, .quality-assessment { padding: 12px; }
   .quality-methodology-grid p, .quality-assessment p { font-size: 10px; }
+  .tracker-overview { margin-top: 18px; padding: 16px; }
+  .tracker-overview > h2 { font-size: 21px; }
   .record { padding: 37px 0 42px; }
   .campaign-section { padding: 37px 0 28px; }
   .campaign-grid { gap: 14px; }
