@@ -2,9 +2,9 @@ Sutcliffe Tracker | Mark Sutcliffe Environmental Vote Tracker
 Metadata, collection plan, and methods
 
 Dataset purpose
-I assembled this list of Mayor Mark Sutcliffe's recorded votes on motions I
-retained after reviewing their environmental relevance. It is not a complete
-vote history, an environmental performance score, or proof of policy impact.
+This dataset contains Mayor Mark Sutcliffe's recorded votes on motions retained
+after review of their environmental relevance. It is not a complete vote
+history, an environmental performance score, or proof of policy impact.
 
 Sources and lineage
 - Vote and motion details: saved HowTheyVoted.ca Ottawa archive, covering
@@ -14,56 +14,56 @@ Sources and lineage
   meeting_id, agenda_item_number, and motion_id identify its meeting context.
 - Geometry: City of Ottawa ArcGIS Wards layer, dissolved to one Ottawa-wide
   boundary. The same polygon is repeated for each year; it does not locate a vote.
-- Candidate review: I checked 242 Sutcliffe recorded roll-call
-  rows across 81 meeting dates
-  against a keyword-screened candidate set. I made record-level decisions on
-  119 candidates, retaining 79 and
-  excluding 40. I did not manually review every Council
-  agenda item or attachment.
+- Candidate review: 242 Sutcliffe recorded roll-call rows across
+  81 meeting dates were compared
+  with a keyword-screened candidate set. Record-level decisions were made on
+  119 candidates, with 79 retained and
+  40 excluded. Not every Council agenda item or attachment
+  was manually reviewed.
 
 How the fields were derived
-- I screened agenda titles, motion text, summaries, and tags for environmental
-  and transport terms. environment_terms lists matched terms;
+- Agenda titles, motion text, summaries, and tags were screened for
+  environmental and transport terms. environment_terms lists matched terms;
   environment_term_sources names the archive fields containing each match.
 - environmental_categories are automated topic labels derived from term
   matches. They are search aids, not the inclusion decision.
-- I reviewed each candidate against the exact motion wording and linked
-  official meeting record. I assessed the motion actually voted on, not merely
-  its parent report or agenda label. I did not treat accessibility,
-  affordability, or safety alone as environmental relevance.
-- I assigned environmental_relevance as a direct or indirect review
-  classification. Direct means the motion expressly addresses an environmental
-  outcome or policy; indirect means I identified a stated plausible
-  environmental pathway, although the motion is not itself an environmental
-  outcome decision. I keep separate exclusion explanations in the standalone
+- Each candidate was checked against the exact motion wording and linked
+  official meeting record. The motion actually voted on was assessed, not
+  merely its parent report or agenda label. Accessibility, affordability, or
+  safety alone was not treated as environmental relevance.
+- environmental_relevance records a direct or indirect review classification.
+  Direct means the motion expressly addresses an environmental outcome or
+  policy; indirect means a stated plausible environmental pathway was
+  identified, although the motion is not itself an environmental outcome
+  decision. Separate exclusion explanations are provided in the standalone
   app's review log.
-- I recorded the motion-specific reason and limitation in
-  environmental_screen_explanation. I copied member_vote and motion_result
+- The motion-specific reason and limitation are recorded in
+  environmental_screen_explanation. member_vote and motion_result are copied
   from the vote archive; source_url points to the official City meeting record.
-- review_method identifies my record-level review approach. I did not estimate
-  actual emissions, environmental effect, or the mayor's personal motive.
+- review_method identifies the record-level review approach. Actual emissions,
+  environmental effect, and the mayor's personal motive were not estimated.
 - collection_method, collection_time, collection_frequency, collection_device,
   geographic_extent, citizen_participation, licensing_note, update_method, and
   reporting_method document how this release was assembled and maintained.
 
 Quality controls and status
-- I use the build to count source dates, meetings, agenda items, motions, vote
-  rows, and vote fingerprints, then reconcile generated counts, identities, and
+- The build counts source dates, meetings, agenda items, motions, vote rows,
+  and vote fingerprints, then reconciles generated counts, identities, and
   choices against those source values.
-- I validate JSON/CSV field agreement, role-specific totals, official source
-  links, year-by-year GeoJSON vote totals against the retained CSV, and the
-  expected contents of the GIS and standalone-site bundles.
-- I maintain a focused backend test suite for source-integrity failures,
-  mismatched outputs, unreviewed candidates, joins, and publication behavior.
+- JSON/CSV field agreement, role-specific totals, official source links,
+  year-by-year GeoJSON vote totals against the retained CSV, and expected GIS
+  and standalone-site bundle contents are validated.
+- A focused backend test suite covers source-integrity failures, mismatched
+  outputs, unreviewed candidates, joins, and publication behavior.
 - These are reproducible project-level controls, not external certification.
-  I do not claim compliance with a named data-quality/statistical standard,
-  independent double-coding of all decisions, or a measured inter-reviewer
-  agreement score. My automated checks cannot validate the substantive
+  Compliance with a named data-quality/statistical standard, independent
+  double-coding of all decisions, and a measured inter-reviewer agreement
+  score are not claimed. Automated checks cannot validate the substantive
   correctness of every environmental classification.
-- My coverage is limited to the saved archive and keyword-screened candidate
-  set. I may miss relevant items omitted by the archive or not captured by the
-  search terms; I did not manually review the full Council agenda and all
-  attachments.
+- Coverage is limited to the saved archive and keyword-screened candidate set.
+  Relevant items omitted by the archive or not captured by the search terms
+  may be missed; the full Council agenda and all attachments were not manually
+  reviewed.
 
 Field guide: CSV vote table
 - date, year: vote date and its four-digit calendar year, from the vote archive.
@@ -77,8 +77,8 @@ Field guide: CSV vote table
   record type, member, and recorded direction.
 - environment_terms, environment_categories: automated screening terms and
   topic labels; not proof of inclusion or impact.
-- environmental_relevance, environmental_screen_explanation: human review
-  outcome and motion-specific reasoning.
+- environmental_relevance, environmental_screen_explanation: motion-level
+  review outcome and motion-specific reasoning.
 - environment_term_sources: screening term followed by the archive field(s)
   where it matched (agenda title, motion text, summary, or agenda tags).
 - review_method: record-level review method described above.
@@ -113,53 +113,53 @@ the amendment addressed accessibility, not environmental policy, despite its
 parent report concerning zero-emission buses.
 
 Collection and long-term maintenance plan
-- What I collect: I record Mayor Sutcliffe's Council votes on motions I screen
-  for possible environmental relevance. This is documentary policy data, not
+- What is collected: Mayor Sutcliffe's Council votes on motions screened for
+  possible environmental relevance. This is documentary policy data, not
   field measurement or environmental monitoring.
-- How and when I collect it: I use Council-meeting records as they appear in
-  the source archive. I record the meeting/vote date, not time of day; I make no
-  continuous or hourly observations.
+- How and when: Council-meeting records are used as they appear in the source
+  archive. Meeting/vote dates are recorded, not times of day; no continuous or
+  hourly observations are made.
 - Frequency: this saved release uses the archive through
-  2026-11-25; I do not refresh it automatically. I propose
-  a quarterly archive review and checks of reported material source corrections.
-  I have not scheduled this proposed cadence as a service.
-- Equipment and software: I do not use a sensor, GPS device, or smartphone to
-  collect these records. I use a computer, the saved JSON archive, browser
-  access to City eScribe, Python build/validation scripts, and QGIS or ArcGIS
-  for mapping and publication.
-- Geographic extent: I cover the City of Ottawa municipal jurisdiction.
-  Individual votes are citywide Council decisions; I do not infer ward,
-  polling-place, bus-route, or project-location geometry. I repeat one
-  Ottawa-wide boundary in the annual GeoJSON to show year totals only.
-- Citizen involvement: citizens do not currently collect these records for
-  me. I could let residents suggest a missed motion or report a source
-  correction in a future participation process. I would ask for a meeting date,
-  agenda item, official source link, and reason, then verify the suggestion
-  against the record and document my decision. I would not publish personal
-  information or accept unverified submissions as votes.
-- Licensing: I retain source citations and attribution, but I do not claim an
-  open licence for the source archive, City records, or boundary geometry.
-  Before I redistribute or reuse the data, I need to check the current terms
-  and licence for each source and the City geometry service. Public access does
-  not automatically give me permission to republish bulk source content.
-- Updating: for a future release, I would obtain or verify a newer source
-  archive, record its coverage and retrieval date, rebuild the exports, review
-  new or changed candidate motions against official minutes, reconcile CSV and
-  GeoJSON totals, and inspect exclusions and source links. I would publish the
-  new version with its archive end date and a short change note, keeping the
-  prior validated release for comparison and rollback. I have no verified
-  automatic downloader or scheduled refresh.
-- Communication: I provide the CSV as a searchable hosted table and the annual
-  GeoJSON as citywide context, linked from the interactive viewer/StoryMap. I
-  state the coverage dates, retained/excluded totals, direct/indirect
-  definitions, source links, and limitations alongside the files. I aim to use
-  plain-language explanations and an accessible downloadable table; I would
-  add a visible correction contact or issue route if I establish a public
-  review process.
+  2026-11-25; it is not refreshed automatically. A
+  quarterly archive review and checks of reported material source corrections
+  are proposed, but this cadence is not scheduled as a service.
+- Equipment and software: No sensor, GPS device, or smartphone is used.
+  The workflow uses a computer, the saved JSON archive, browser access to City
+  eScribe, Python build/validation scripts, and QGIS or ArcGIS for mapping and
+  publication.
+- Geographic extent: Coverage is the City of Ottawa municipal jurisdiction.
+  Individual votes are citywide Council decisions; no ward, polling-place,
+  bus-route, or project-location geometry is inferred. One Ottawa-wide
+  boundary is repeated in the annual GeoJSON to show year totals only.
+- Citizen involvement: Citizens do not currently collect these records.
+  Residents could suggest a missed motion or report a source correction
+  through a future participation process. Suggestions should include a meeting
+  date, agenda item, official source link, and reason, and should be verified
+  against the record with the decision documented. Personal information should
+  not be published, and unverified submissions should not be accepted as votes.
+- Licensing: Source citations and attribution are retained, but no open
+  licence is claimed for the source archive, City records, or boundary geometry.
+  Current terms and licences for each source and the City geometry service must
+  be checked before redistribution or reuse. Public access does not
+  automatically grant permission to republish bulk source content.
+- Updating: For a future release, a newer source archive should be obtained or
+  verified, its coverage and retrieval date recorded, and the exports rebuilt.
+  New or changed candidate motions should be reviewed against official minutes;
+  CSV and GeoJSON totals, exclusions, and source links should be checked. The
+  new version should include its archive end date and a short change note, with
+  the prior validated release retained for comparison and rollback. No verified
+  automatic downloader or scheduled refresh is in place.
+- Communication: The CSV is provided as a searchable hosted table and the
+  annual GeoJSON as citywide context, linked from the interactive
+  viewer/StoryMap. Coverage dates, retained/excluded totals, direct/indirect
+  definitions, source links, and limitations are stated alongside the files.
+  Plain-language explanations and an accessible downloadable table are used;
+  a visible correction contact or issue route could be added if a public review
+  process is established.
 
 Limitations
-My archive coverage is finite and may omit records, attachments, or indirect
+Archive coverage is finite and may omit records, attachments, or indirect
 effects. The first and last calendar years are partial. Vote direction describes
-the motion, not whether it was environmentally beneficial. I repeat one Ottawa
-polygon per year in the GeoJSON for citywide context; it contains no ward or
-motion locations. I publish the CSV as a hosted table, not a point layer.
+the motion, not whether it was environmentally beneficial. One Ottawa polygon
+per year is repeated in the GeoJSON for citywide context; it contains no ward or
+motion locations. The CSV is published as a hosted table, not a point layer.
